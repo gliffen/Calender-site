@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "window": {
-  "from": "2026-12-16",
-  "to": "2027-01-13"
+  "from": "2026-12-17",
+  "to": "2027-01-14"
  },
  "notes": "Edited daily by a scheduled Claude task. See TASK.md for the schema and rules.",
  "events": [
@@ -605,7 +605,7 @@
   {
    "id": "boulder-jingle-jam",
    "name": "Boulder County Jingle Jam",
-   "venue": "4747 Pearl St",
+   "venue": "Roots Music Project, 4747 Pearl St",
    "town": "Boulder",
    "lat": 40.026,
    "lng": -105.243,
@@ -627,16 +627,16 @@
    "when": "evening",
    "hrs": "6 PM",
    "pa": 30,
-   "pk": 30,
    "kids": 1,
    "minAge": 0,
    "crowd": 2,
    "energy": 2,
    "indoor": 1,
-   "trust": "tip",
+   "trust": "v",
    "deal": "$30 in advance, $35 at the door; benefits Sister Carmen Community Center",
-   "expect": "A bluegrass, country and Americana jam with 50-plus local musicians. A friendly, foot-tapping benefit crowd. The age policy isn’t listed, so check before bringing kids.",
-   "src": "https://www.axios.com/local/boulder/2026/12/03/boulder-holiday-events-guide-2026"
+   "expect": "A bluegrass, country and Americana jam with 50-plus Front Range musicians, benefiting Sister Carmen Community Center. A friendly, foot-tapping benefit crowd. A kids’ price and age policy aren’t listed, so check before bringing kids.",
+   "src": "https://www.axios.com/local/boulder/2026/12/03/boulder-holiday-events-guide-2026",
+   "checked": "2026-12-17"
   },
   {
    "id": "broomfield-dnd",
@@ -1204,20 +1204,20 @@
     6
    ],
    "from": "2026-11-20",
-   "to": "2026-12-31",
+   "to": "2027-01-01",
    "when": "evening",
-   "hrs": "Nightly; end date not listed",
-   "pa": null,
-   "pk": null,
+   "hrs": "5:30 to 9:30 PM nightly",
    "kids": 1,
    "minAge": 0,
    "crowd": 2,
    "energy": 1,
    "indoor": 1,
    "trust": "tip",
-   "deal": "Ticketed per car; lights synced to music on your radio (also at Red Rocks and Centennial)",
-   "expect": "You stay in your warm car, so it’s great with little kids or on a freezing night. Lines of cars can back up on weekends.",
-   "src": "https://visitdenver.com/milehighholidays/lights-extravaganzas/"
+   "deal": "$35 per car plus taxes and fees; lights synced to music on your radio",
+   "expect": "You stay in your warm car, so it’s great with little kids or on a freezing night. Lines of cars can back up on weekends. Hours come from a deals site, so confirm before you go.",
+   "src": "https://www.milehighonthecheap.com/christmas-in-color-denver-colorado",
+   "flat": 35,
+   "checked": "2026-12-17"
   },
   {
    "id": "noco-winter-wonderland",
@@ -1327,7 +1327,8 @@
    "trust": "tip",
    "deal": "Free",
    "expect": "A small-town park display, quiet on weeknights. Best as part of a day trip to Estes and Rocky Mountain National Park.",
-   "src": "https://www.visitestespark.com/events-calendar/holidays/"
+   "src": "https://www.visitestespark.com/events-calendar/holidays/",
+   "checked": "2026-12-17"
   },
   {
    "id": "cos-magic-of-lights",
@@ -1493,8 +1494,6 @@
    "days": [
     0,
     1,
-    2,
-    3,
     4,
     5,
     6
@@ -1502,18 +1501,19 @@
    "from": "2026-11-20",
    "to": "2026-12-24",
    "when": "day",
-   "hrs": "Select days through Dec 24",
-   "pa": null,
-   "pk": null,
+   "hrs": "9:30 AM to 4:30 PM (rides close 4:15; Dec 24 closes 4 PM); closed Tue and Wed",
+   "pa": 38,
+   "pk": 38,
    "kids": 1,
    "minAge": 0,
    "crowd": 2,
    "energy": 3,
    "indoor": 0,
-   "trust": "tip",
-   "deal": "Rides, shopping and Santa (prices vary)",
-   "expect": "An old-school mountain amusement park aimed at younger kids. It’s at altitude, so it gets cold. Check which days it’s open.",
-   "src": "https://www.axios.com/local/colorado-springs/2026/11/29/colorado-springs-holiday-guide-2026-christmas-hanukkah-holiday-events"
+   "trust": "v",
+   "deal": "$38 ride pass ages 3 and up; 2 and under free with a paying adult; timed reservations on peak days",
+   "expect": "An old-school mountain amusement park aimed at younger kids. It’s at altitude, so it gets cold. Weekends and holiday week need a timed online reservation.",
+   "src": "https://northpolecolorado.com/ride-passes-dates/",
+   "checked": "2026-12-17"
   },
   {
    "id": "cos-white-christmas",
@@ -2463,7 +2463,7 @@
    "deal": "Themed public skate (price not published)",
    "expect": "A themed session at the indoor rink right in Superior. Prices aren’t posted, so call ahead.",
    "src": "https://www.uncovercolorado.com/ice-skating/sport-stable",
-   "img": "https://www.uncovercolorado.com/wp-content/uploads/2022/01/sport-stable-superior-colorado-rink.jpeg"
+   "checked": "2026-12-17"
   },
   {
    "id": "sup-whoville-skate",
@@ -2486,7 +2486,7 @@
    "deal": "Grinch-themed public skate (price not published)",
    "expect": "A late-morning themed skate that will be mostly families with kids. Prices aren’t posted, so call ahead.",
    "src": "https://www.uncovercolorado.com/ice-skating/sport-stable",
-   "img": "https://www.uncovercolorado.com/wp-content/uploads/2022/01/sport-stable-superior-colorado-rink.jpeg"
+   "checked": "2026-12-17"
   },
   {
    "id": "flipside-showcase",
@@ -2503,15 +2503,16 @@
     "2026-12-18"
    ],
    "when": "evening",
-   "hrs": "Evening",
+   "hrs": "7 to 8:30 PM",
    "kids": 0,
    "minAge": 18,
    "crowd": 1,
    "energy": 3,
-   "trust": "tip",
-   "deal": "Ticketed improv and sketch",
-   "expect": "A small improv room with a crowd that leans adult. Loose and goofy; no need to dress up. Its old ticket page is gone, so confirm the show before you go.",
-   "src": "https://allevents.in/superior-co/all"
+   "trust": "v",
+   "deal": "Ticketed improv, sketch and stand-up (price not stated)",
+   "expect": "A small improv room with a crowd that leans adult. Loose and goofy; no need to dress up. The price isn’t listed on the ticket page’s date list.",
+   "src": "https://events.humanitix.com/12-12-what-the-flipside-improv-sketch-and-stand-up-comedy",
+   "checked": "2026-12-17"
   },
   {
    "id": "flipside-improv",
@@ -2528,15 +2529,16 @@
     "2026-12-19"
    ],
    "when": "evening",
-   "hrs": "Evening",
+   "hrs": "7 to 8 PM",
    "kids": 0,
    "minAge": 18,
    "crowd": 1,
    "energy": 3,
-   "trust": "tip",
-   "deal": "Ticketed improv show",
-   "expect": "Same small room as the showcase, with an adult-leaning crowd. Its old ticket page is gone, so confirm the show before you go.",
-   "src": "https://allevents.in/superior-co/all"
+   "trust": "v",
+   "deal": "Ticketed improv with Red Thread Playback Theatre and Tip of the Iceberg (price not stated)",
+   "expect": "Same small room as the showcase, with an adult-leaning crowd. A “Rescripted Cinema” show follows at 8 PM the same night.",
+   "src": "https://events.humanitix.com/12-12-what-the-flipside-improv-sketch-and-stand-up-comedy",
+   "checked": "2026-12-17"
   },
   {
    "id": "amp-jolabok",
@@ -2562,7 +2564,8 @@
    "trust": "tip",
    "deal": "Free; the Icelandic Christmas Eve book swap",
    "expect": "A cozy bookstore evening built around trading books. It’s an exchange, so bringing a book to swap is probably expected.",
-   "src": "https://allevents.in/superior-co/all"
+   "src": "https://allevents.in/superior-co/all",
+   "checked": "2026-12-17"
   },
   {
    "id": "amp-author",
@@ -2586,7 +2589,8 @@
    "trust": "tip",
    "deal": "$7 author talk",
    "expect": "A small, quiet bookstore event. Good for readers; not a kid outing.",
-   "src": "https://allevents.in/superior-co/all"
+   "src": "https://allevents.in/superior-co/all",
+   "checked": "2026-12-17"
   },
   {
    "id": "lou-home-heart",
@@ -2866,7 +2870,8 @@
    "trust": "tip",
    "deal": "Free to play",
    "expect": "A low-key clubhouse bar game night. The age policy isn’t listed, so check before bringing kids.",
-   "src": "https://allevents.in/louisville-co/all"
+   "src": "https://allevents.in/louisville-co/all",
+   "checked": "2026-12-17"
   },
   {
    "id": "lou-underground-comedy",
@@ -2944,7 +2949,8 @@
    "trust": "tip",
    "deal": "Hands-on cocktail class (price not listed)",
    "expect": "A small, hands-on class in a speakeasy bar. Good as a date night.",
-   "src": "https://allevents.in/louisville-co/all"
+   "src": "https://allevents.in/louisville-co/all",
+   "checked": "2026-12-17"
   },
   {
    "id": "lou-tango",
@@ -2994,7 +3000,8 @@
    "trust": "tip",
    "deal": "Free 21+ Pilates-and-painting night",
    "expect": "A small studio session mixing a light workout with painting. Social and relaxed.",
-   "src": "https://allevents.in/louisville-co/all"
+   "src": "https://allevents.in/louisville-co/all",
+   "checked": "2026-12-17"
   },
   {
    "id": "jasmine-nye",
@@ -3043,7 +3050,8 @@
    "trust": "tip",
    "deal": "Free to play",
    "expect": "A late trivia start in a pizza pub, so it skews adult.",
-   "src": "https://trivianearme.net/louisville-co"
+   "src": "https://trivianearme.net/louisville-co",
+   "checked": "2026-12-17"
   },
   {
    "id": "12degree-trivia",
@@ -3065,7 +3073,8 @@
    "trust": "tip",
    "deal": "Free to play",
    "expect": "Downtown brewery trivia with a regulars’ crowd. 12Degree posts specials mostly on Instagram, so check there.",
-   "src": "https://trivianearme.net/louisville-co"
+   "src": "https://trivianearme.net/louisville-co",
+   "checked": "2026-12-17"
   },
   {
    "id": "laf-santa-sirens",
@@ -3116,28 +3125,6 @@
    "energy": 1,
    "deal": "Free bilingual carols and cookies",
    "expect": "A cozy family evening in Spanish and English. Easy to pair with Santa and Sirens the same night.",
-   "src": "https://www.lafayetteco.gov/calendar.aspx"
-  },
-  {
-   "id": "laf-santa-story",
-   "name": "Storytime with Santa",
-   "venue": "Lafayette Public Library",
-   "town": "Lafayette",
-   "lat": 39.993,
-   "lng": -105.098,
-   "cats": [
-    "family",
-    "holiday"
-   ],
-   "dates": [
-    "2026-12-16"
-   ],
-   "when": "day",
-   "hrs": "Morning",
-   "pa": 0,
-   "pk": 0,
-   "deal": "Free",
-   "expect": "A morning storytime for little kids with a Santa visit, so expect a full room.",
    "src": "https://www.lafayetteco.gov/calendar.aspx"
   },
   {
@@ -3423,7 +3410,6 @@
     "community"
    ],
    "dates": [
-    "2026-12-16",
     "2026-12-30",
     "2027-01-13"
    ],
@@ -3494,11 +3480,12 @@
    "pk": 0,
    "indoor": 0,
    "crowd": 3,
-   "trust": "tip",
-   "deal": "Looks free (cost not stated)",
-   "expect": "A sponsored public skate that will likely draw a crowd if it is free. Confirm with the rink.",
-   "src": "https://www.erieco.gov/icerink",
-   "img": "https://www.erieco.gov/ImageRepository/Document?documentID=21456"
+   "trust": "v",
+   "deal": "Free for the first 100 skaters, rental included (sponsored by Allo Fiber)",
+   "expect": "The town’s free sponsored skate night at the Coal Creek Park rink. Only the first 100 skaters get in free, so arrive early.",
+   "src": "https://www.erieco.gov/Calendar.aspx?EID=5530",
+   "img": "https://www.erieco.gov/ImageRepository/Document?documentID=21456",
+   "checked": "2026-12-17"
   },
   {
    "id": "erie-country-skate",
@@ -3579,29 +3566,6 @@
    "deal": "Free drop-in; an instructor is on hand",
    "expect": "Relaxed games with other adults; beginners can get pointers.",
    "src": "https://highplains.libcal.com/ajax/calendar/list?c=-1&date=2027-01-07&perpage=200&page=1&inc=0"
-  },
-  {
-   "id": "erie-mahjong",
-   "name": "Mahjong Meetup",
-   "venue": "Erie Community Library",
-   "town": "Erie",
-   "lat": 40.039,
-   "lng": -105.047,
-   "cats": [
-    "community"
-   ],
-   "dates": [
-    "2026-12-16"
-   ],
-   "hrs": "Dec 16",
-   "pa": 0,
-   "kids": 0,
-   "minAge": 18,
-   "crowd": 1,
-   "energy": 1,
-   "deal": "Free",
-   "expect": "A small table-game group for adults; quiet and social.",
-   "src": "https://highplains.libcal.com/ajax/calendar/list?c=-1&date=2026-12-16&perpage=200&page=1&inc=0"
   },
   {
    "id": "erie-pokemon",
@@ -4520,7 +4484,7 @@
   },
   {
    "id": "werks-bingo",
-   "name": "Free bingo",
+   "name": "Traditional bingo with Lunchbox",
    "venue": "The Werks",
    "town": "Wheat Ridge",
    "lat": 39.77,
@@ -4533,13 +4497,14 @@
     "2026-12-22"
    ],
    "when": "evening",
-   "hrs": "Dec 22",
+   "hrs": "6 PM",
    "pa": 0,
    "pk": 0,
-   "trust": "tip",
+   "trust": "v",
    "deal": "Free",
    "expect": "A casual neighborhood game night.",
-   "src": "https://allevents.in/wheat-ridge"
+   "src": "https://www.eventbrite.ca/o/112626437731",
+   "checked": "2026-12-17"
   },
   {
    "id": "werks-music",
@@ -4861,7 +4826,8 @@
    "trust": "tip",
    "deal": "$5 movie; wear pajamas",
    "expect": "A cozy small-town movie night for little kids.",
-   "src": "https://allevents.in/windsor-co"
+   "src": "https://allevents.in/windsor-co",
+   "checked": "2026-12-17"
   },
   {
    "id": "windsor-carriage",
@@ -4882,7 +4848,8 @@
    "trust": "tip",
    "deal": "Downtown carriage rides (price not listed)",
    "expect": "A short, charming ride; lines are likely.",
-   "src": "https://allevents.in/windsor-co"
+   "src": "https://allevents.in/windsor-co",
+   "checked": "2026-12-17"
   },
   {
    "id": "ullr-parade",
@@ -5680,6 +5647,1115 @@
    "deal": "$7 tickets",
    "expect": "Dinner served at your seat, with a strict no-talking rule. Some showings are adults-only.",
    "src": "https://www.milehighonthecheap.com/tuesday-movie-ticket-deals-discounts-denver"
+  },
+  {
+   "id": "nwss-parade",
+   "name": "National Western Stock Show kickoff parade",
+   "venue": "17th St from Union Station to Glenarm",
+   "town": "Denver",
+   "lat": 39.751,
+   "lng": -104.995,
+   "cats": [
+    "community",
+    "family",
+    "outdoors"
+   ],
+   "dates": [
+    "2027-01-07"
+   ],
+   "when": "day",
+   "hrs": "Noon",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "Free to watch along the route (no cost stated)",
+   "expect": "Longhorn cattle are driven down 17th Street through downtown at lunchtime. Office workers and families line the sidewalks; come a little early for a curb spot.",
+   "src": "https://nationalwestern.com/special-events/parade",
+   "img": "https://nationalwestern.com/wp-content/uploads/2025/10/NWSSParadeLonghorns-1.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "nwss-2027",
+   "name": "National Western Stock Show & Rodeo",
+   "venue": "National Western Complex",
+   "town": "Denver",
+   "lat": 39.781,
+   "lng": -104.971,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "to": "2027-01-24",
+   "when": "any",
+   "hrs": "Daily Jan 9 to 24",
+   "crowd": 3,
+   "energy": 3,
+   "indoor": 1,
+   "deal": "Grounds admission $5 to $37 for adults 12 and up and $2 to $9 for ages 3 to 11, depending on the day; 2 and under free",
+   "expect": "Denver’s big January tradition: livestock barns, trade show and rodeo. Opening weekend has the Colorado Fiddle Championships (Jan 9 to 10), and grounds admission covers many shows. Weekends are packed.",
+   "src": "https://nationalwestern.com/grounds-admission/",
+   "checked": "2026-12-17",
+   "from": "2027-01-09"
+  },
+  {
+   "id": "cso-vienna-nye",
+   "name": "Colorado Symphony: “A Night in Vienna”",
+   "venue": "Boettcher Concert Hall",
+   "town": "Denver",
+   "lat": 39.745,
+   "lng": -104.998,
+   "cats": [
+    "music",
+    "arts",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "evening",
+   "hrs": "6:30 PM",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 1,
+   "deal": "Ticketed (price not stated)",
+   "expect": "An early New Year’s Eve concert of waltzes, polkas and marches, led by Christopher Dragon. A dressy but relaxed crowd that’s home before midnight.",
+   "src": "https://www.artsandvenuesdenver.com/events/detail/a-night-in-vienna-7931",
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/FY26-Night-in-Vienna-720x400-1.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "broncos-xmas",
+   "name": "Broncos vs. Bills on Christmas Day",
+   "venue": "Empower Field at Mile High",
+   "town": "Denver",
+   "lat": 39.744,
+   "lng": -105.02,
+   "cats": [
+    "community",
+    "night"
+   ],
+   "dates": [
+    "2026-12-25"
+   ],
+   "when": "day",
+   "hrs": "2:30 PM kickoff",
+   "crowd": 3,
+   "energy": 3,
+   "indoor": 0,
+   "deal": "Ticketed (price not stated); streams on Netflix",
+   "expect": "The Broncos’ first home game ever on Christmas Day. Expect a sold-out, loud, bundled-up crowd and heavy traffic around the stadium.",
+   "src": "https://www.denverbroncos.com/news/broncos-2026-home-slate-headlined-by-early-prime-time-games-christmas-day-matchup",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cpw-first-day-hikes",
+   "name": "First Day Hikes at more state parks",
+   "venue": "Eldorado Canyon, St. Vrain, Barr Lake, Staunton and other state parks",
+   "town": "Eldorado Springs",
+   "lat": 39.931,
+   "lng": -105.293,
+   "cats": [
+    "outdoors",
+    "active",
+    "family"
+   ],
+   "dates": [
+    "2027-01-01"
+   ],
+   "when": "day",
+   "hrs": "Roughly 8 AM to 5 PM; times vary by park",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "Free hikes; a state parks pass is required and some parks need registration",
+   "expect": "Colorado State Parks’ New Year’s Day tradition, with guided and self-guided walks at Eldorado Canyon, St. Vrain, Barr Lake, Boyd Lake, Lory, Staunton and more. Check each park’s listing for times.",
+   "src": "https://cpw.state.co.us/event/events-and-festivals/2027/01/first-day-hikes",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "georgetown-loop-nye",
+   "name": "New Year’s Train and Encore Train",
+   "venue": "Georgetown Loop Railroad",
+   "town": "Georgetown",
+   "lat": 39.706,
+   "lng": -105.697,
+   "cats": [
+    "holiday",
+    "family",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "when": "any",
+   "hrs": "New Year’s Train daytime Dec 26 to Jan 1; Encore Train day and evening Jan 2 to 3",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 1,
+   "deal": "Ticketed (price not stated); heated coaches",
+   "expect": "A ride on the historic mountain railroad in heated cars. The Encore runs on Jan 2 to 3 add evening trips through the Lighted Forest.",
+   "src": "https://www.georgetownlooprr.com/events",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cmd-snow-days",
+   "name": "Snow Days",
+   "venue": "Children’s Museum of Denver at Marsico Campus",
+   "town": "Denver",
+   "lat": 39.749,
+   "lng": -105.014,
+   "cats": [
+    "family",
+    "active"
+   ],
+   "to": "2027-01-31",
+   "when": "day",
+   "hrs": "9 AM to 4 PM",
+   "pa": 19.75,
+   "pk": 19.75,
+   "crowd": 3,
+   "energy": 3,
+   "indoor": 1,
+   "deal": "Included with admission: $19.75 ages 2 to 59, $17.75 age 1, under 1 free",
+   "expect": "A real-snow sledding hill, a sock-skating rink and pretend ice fishing, built for little kids. Adults can’t visit without a child, and winter break days get busy.",
+   "src": "https://www.mychildsmuseum.org/exhibits/snow-days",
+   "checked": "2026-12-17",
+   "from": "2026-12-17"
+  },
+  {
+   "id": "ls-denver-family",
+   "name": "Family Unlimited bowling",
+   "venue": "Lucky Strike Denver",
+   "town": "Denver",
+   "lat": 39.744,
+   "lng": -104.992,
+   "cats": [
+    "family",
+    "active"
+   ],
+   "days": [
+    0,
+    6
+   ],
+   "when": "day",
+   "hrs": "11 AM to 3 PM, holidays included",
+   "pa": 22.99,
+   "pk": 22.99,
+   "crowd": 3,
+   "energy": 3,
+   "indoor": 1,
+   "deal": "$22.99 per person for unlimited bowling with shoes; arcade play is half price on Wednesdays",
+   "expect": "Weekend daytime family bowling downtown. Lanes fill up over winter break, so go early.",
+   "src": "https://www.luckystrikeent.com/location/lucky-strike-denver/specials",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "wolf-winter-wonderland",
+   "name": "Winter Wonderland with the Wolves",
+   "venue": "Colorado Wolf and Wildlife Center",
+   "town": "Divide",
+   "lat": 38.948,
+   "lng": -105.123,
+   "cats": [
+    "outdoors",
+    "family",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "9 to 11 AM",
+   "pa": 40,
+   "pk": 20,
+   "crowd": 1,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "$40 ages 12 and up, $20 ages 11 and under; RSVP by phone (719-687-9742)",
+   "expect": "A small morning visit with the center’s wolves at 9,000 feet. Dress for real cold.",
+   "src": "https://www.wolfeducation.org/calendar",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "garman-magic-town",
+   "name": "Christmas in Magic Town",
+   "venue": "Michael Garman Museum",
+   "town": "Colorado Springs",
+   "lat": 38.847,
+   "lng": -104.858,
+   "cats": [
+    "holiday",
+    "arts",
+    "family"
+   ],
+   "to": "2027-01-03",
+   "when": "day",
+   "hrs": "Mon to Sat 10 AM to 5 PM, Sun 11 AM to 4 PM",
+   "pa": 10,
+   "pk": 6,
+   "crowd": 2,
+   "energy": 1,
+   "indoor": 1,
+   "deal": "$10 adults, $9 seniors, $6 ages 6 to 17, 5 and under free",
+   "expect": "A miniature holiday town of handmade sculptures in Old Colorado City. A quick, quiet stop that pairs well with the Christkindlmarket nearby.",
+   "src": "https://www.visitcos.com/events/holidays/christmas/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "flying-w-jubilee",
+   "name": "Cowboy Christmas Jubilee",
+   "venue": "Flying W Ranch",
+   "town": "Colorado Springs",
+   "lat": 38.928,
+   "lng": -104.868,
+   "cats": [
+    "holiday",
+    "music",
+    "food",
+    "family"
+   ],
+   "to": "2026-12-23",
+   "when": "evening",
+   "hrs": "Shows at 3, 6, 6:30 or 7 PM",
+   "pa": 68,
+   "pk": 33,
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 1,
+   "deal": "$68 adults, $33 ages 4 to 12, 3 and under free; dinner included",
+   "expect": "A chuckwagon dinner and western Christmas music show. A family crowd; book a specific show time.",
+   "src": "https://www.visitcos.com/events/holidays/christmas/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "bcpos-hammering",
+   "name": "Hammering on the Farm",
+   "venue": "Agricultural Heritage Center",
+   "town": "Longmont",
+   "lat": 40.214,
+   "lng": -105.168,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "dates": [
+    "2027-01-02"
+   ],
+   "when": "day",
+   "hrs": "10 AM to noon (site open 10 AM to 5 PM)",
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Drop in, no registration (cost not stated)",
+   "expect": "Watch a blacksmith work the coal forge and learn the tools at the county’s historic farm. Low-key and good for curious kids.",
+   "src": "https://bouldercounty.gov/event/hammering-on-the-farm-jan-2/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "bcpos-comets",
+   "name": "Astronomy: Comets, a Wandering Wonder",
+   "venue": "Ron Stewart Preserve at Rabbit Mountain",
+   "town": "Lyons",
+   "lat": 40.24,
+   "lng": -105.22,
+   "cats": [
+    "outdoors",
+    "family"
+   ],
+   "dates": [
+    "2027-01-08"
+   ],
+   "when": "evening",
+   "hrs": "4:30 to 7 PM",
+   "crowd": 1,
+   "energy": 1,
+   "indoor": 0,
+   "deal": "Registration required (cost not stated)",
+   "expect": "A talk at the picnic shelter on the two comets nearing the sun this January, then stargazing through Longmont Astronomical Society telescopes. Dress warmly.",
+   "src": "https://bouldercounty.gov/event/astronomy-wandering-wonder/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cherry-creek-noon-nye",
+   "name": "New Year’s Eve Noon",
+   "venue": "Cherry Creek State Park Lake House",
+   "town": "Greenwood Village",
+   "lat": 39.639,
+   "lng": -104.853,
+   "cats": [
+    "holiday",
+    "family",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM",
+   "crowd": 2,
+   "energy": 3,
+   "deal": "No event fee listed; registration asked; park pass likely needed",
+   "expect": "A noisemaker craft, face painting, treats and a countdown at noon for kids who won’t make it to midnight.",
+   "src": "https://cpw.state.co.us/event/holiday/2026/12/new-years-eve-noon",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "chatfield-first-5k",
+   "name": "First Day 5K",
+   "venue": "Chatfield State Park (Gravel Ponds)",
+   "town": "Littleton",
+   "lat": 39.548,
+   "lng": -105.065,
+   "cats": [
+    "active",
+    "outdoors",
+    "family"
+   ],
+   "dates": [
+    "2027-01-01"
+   ],
+   "when": "day",
+   "hrs": "10 AM to noon (runners 10:10, walkers 10:15)",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "Free registration, limited to 150; state park pass required",
+   "expect": "A casual, untimed New Year’s Day 5K through cottonwoods and prairie, with giveaways for everyone.",
+   "src": "https://cpw.state.co.us/event/events-and-festivals/2027/01/first-day-5k",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "staunton-ice-fishing",
+   "name": "Ice Fishing 101",
+   "venue": "Staunton State Park (Davis Ponds)",
+   "town": "Pine",
+   "lat": 39.5,
+   "lng": -105.379,
+   "cats": [
+    "outdoors",
+    "active",
+    "family"
+   ],
+   "dates": [
+    "2027-01-02"
+   ],
+   "when": "day",
+   "hrs": "9 AM to 1 PM",
+   "crowd": 1,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "No clinic fee listed; parks pass needed, and a fishing license for ages 16 and up; gear provided",
+   "expect": "A beginner clinic for people new to ice fishing. Registration required.",
+   "src": "https://cpw.state.co.us/event/2027/01/ice-fishing-101",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "barr-lake-eagles",
+   "name": "Bald Eagle Outing",
+   "venue": "Barr Lake State Park Nature Center",
+   "town": "Brighton",
+   "lat": 39.938,
+   "lng": -104.759,
+   "cats": [
+    "outdoors",
+    "family"
+   ],
+   "dates": [
+    "2026-12-19",
+    "2027-01-02",
+    "2027-01-09"
+   ],
+   "when": "day",
+   "hrs": "Start time not stated",
+   "pa": 7,
+   "pk": 7,
+   "crowd": 1,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "$7 per person ages 3 and up, plus a $10 park vehicle pass; Spanish interpretation on Dec 19 and Jan 9",
+   "expect": "A guided walk of about 3 miles round trip with Bird Conservancy of the Rockies to watch wintering bald eagles. Binoculars and scopes provided.",
+   "src": "https://www.active.com/brighton-co/science/camp/1-2-bald-eagle-outing-2027",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "avery-paint-a-pint",
+   "name": "Paint-A-Pint",
+   "venue": "Avery Brewing",
+   "town": "Boulder (Gunbarrel)",
+   "lat": 40.063,
+   "lng": -105.205,
+   "cats": [
+    "arts",
+    "night"
+   ],
+   "dates": [
+    "2026-12-22"
+   ],
+   "when": "evening",
+   "hrs": "6 PM",
+   "crowd": 1,
+   "energy": 2,
+   "deal": "Price not stated",
+   "expect": "A painting night in the taproom. The listing doesn’t give a price or age policy, so check first.",
+   "src": "https://www.averybrewing.com/taproom-events",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "avery-yoga",
+   "name": "Full Throttle Yoga",
+   "venue": "Avery Brewing",
+   "town": "Boulder (Gunbarrel)",
+   "lat": 40.063,
+   "lng": -105.205,
+   "cats": [
+    "active"
+   ],
+   "dates": [
+    "2026-12-20",
+    "2027-01-03"
+   ],
+   "when": "day",
+   "hrs": "10:30 to 11:30 AM",
+   "crowd": 1,
+   "energy": 2,
+   "deal": "Price not stated",
+   "expect": "Sunday morning yoga at the brewery on the 1st, 3rd and 5th Sundays.",
+   "src": "https://www.averybrewing.com/taproom-events",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "lefthand-caroling",
+   "name": "Holiday caroling",
+   "venue": "Left Hand Brewing",
+   "town": "Longmont",
+   "lat": 40.159,
+   "lng": -105.115,
+   "cats": [
+    "holiday",
+    "music",
+    "community"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "when": "evening",
+   "hrs": "6 to 8 PM",
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Free to join (no cost stated)",
+   "expect": "Grab a pint and sing holiday classics with friends and family; the brewery calls it a favorite for years.",
+   "src": "https://www.lefthandbrewing.com/event/holiday-caroling-at-left-hand",
+   "img": "https://9e1f107ab36932bd7899-c167113948c837617fb235faa4253299.ssl.cf2.rackcdn.com/uploads/images/full/3914a6121b79016f8a28b73d63a5a59f.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "lefthand-yoga",
+   "name": "Craft Yoga with Brie",
+   "venue": "Left Hand Brewing",
+   "town": "Longmont",
+   "lat": 40.159,
+   "lng": -105.115,
+   "cats": [
+    "active"
+   ],
+   "dates": [
+    "2027-01-03"
+   ],
+   "when": "day",
+   "hrs": "11:15 AM to noon",
+   "pa": 0,
+   "crowd": 1,
+   "energy": 2,
+   "deal": "Free (gratuity appreciated); bring a mat",
+   "expect": "A short Sunday yoga class in the tasting room.",
+   "src": "https://www.lefthandbrewing.com/event/craft-yoga-with-brie-with-the-tasting-room-9",
+   "img": "https://9e1f107ab36932bd7899-c167113948c837617fb235faa4253299.ssl.cf2.rackcdn.com/uploads/images/full/4aff9438f09e4bf7cc3f657ee2d1b620.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "lefthand-sugar-britches",
+   "name": "Free live music with Sugar Britches",
+   "venue": "Left Hand Brewing",
+   "town": "Longmont",
+   "lat": 40.159,
+   "lng": -105.115,
+   "cats": [
+    "music",
+    "night"
+   ],
+   "dates": [
+    "2027-01-08"
+   ],
+   "when": "evening",
+   "hrs": "5:30 to 8:30 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Free",
+   "expect": "A free Friday show in the tasting room.",
+   "src": "https://lefthandbrewing.com/event/free-live-music-in-the-tasting-room-with-sugar-britches",
+   "img": "https://9e1f107ab36932bd7899-c167113948c837617fb235faa4253299.ssl.cf2.rackcdn.com/uploads/images/full/8632429d3bc659256cc38901db40a0b8.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "lefthand-apricot",
+   "name": "National Apricot Day",
+   "venue": "Left Hand Brewing",
+   "town": "Longmont",
+   "lat": 40.159,
+   "lng": -105.115,
+   "cats": [
+    "food",
+    "night"
+   ],
+   "dates": [
+    "2027-01-09"
+   ],
+   "when": "any",
+   "hrs": "11 AM to 8:30 PM",
+   "kids": 0,
+   "minAge": 21,
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Buy one, get one apricot pints; 20% off Dry Dock Apricot beers to go",
+   "expect": "A one-day beer special in the tasting room.",
+   "src": "https://lefthandbrewing.com/event/national-apricot-day-at-left-hand",
+   "img": "https://9e1f107ab36932bd7899-c167113948c837617fb235faa4253299.ssl.cf2.rackcdn.com/uploads/images/full/bc5ed597bfe5de22ea623c95243dc0e9.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "oskar-vegan-market",
+   "name": "Vegan Market",
+   "venue": "Oskar Blues Tasty Weasel Taproom",
+   "town": "Longmont",
+   "lat": 40.143,
+   "lng": -105.129,
+   "cats": [
+    "food",
+    "community"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "2 to 6 PM",
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Free to browse (no cost stated)",
+   "expect": "A monthly market of local vegan businesses hosted by Flora + Fauna Experiences, supporting Luvin Arms Animal Sanctuary.",
+   "src": "https://oskarblues.com/event/vegan-market-december-2026-12-19/",
+   "img": "https://cooler-images.arryved.com/oskar-blues-brewery/vegan-market-december.png?width=1080&height=1080",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "oskar-movie-night",
+   "name": "Solstice movie night",
+   "venue": "Oskar Blues Tasty Weasel Taproom",
+   "town": "Longmont",
+   "lat": 40.143,
+   "lng": -105.129,
+   "cats": [
+    "family",
+    "night"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "when": "evening",
+   "hrs": "6:30 to 8:30 PM",
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Price not stated",
+   "expect": "A surprise movie on the projector for the winter solstice. The listing calls it family friendly, but the site has a 21+ gate, so check before bringing kids.",
+   "src": "https://oskarblues.com/event/movie-night-december-2026-12-21/",
+   "img": "https://cooler-images.arryved.com/oskar-blues-brewery/December-Movie-Social.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "stanley-tiny-tots",
+   "name": "Tiny Tots Holiday Concert",
+   "venue": "Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.763,
+   "lng": -104.88,
+   "cats": [
+    "music",
+    "family",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "9:30 and 10:45 AM",
+   "crowd": 2,
+   "energy": 3,
+   "deal": "Ticketed through Inside the Orchestra (price not stated); for kids 7 and under with their grown-ups",
+   "expect": "Thirty orchestra musicians surround the audience, with an elf narrator, sing-alongs and dancing. ASL interpretation at both shows.",
+   "src": "https://www.stanleymarketplace.com/all-events/tiny-tots-holiday-concert",
+   "img": "https://static1.squarespace.com/static/679006ca4ea95535ada3c0bb/67ad1726fe7e765f0601f7b4/6af73cfeb346d859fdee2006/1794588595761/tinytots.jpeg?format=1500w",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "stanley-smores",
+   "name": "S’mores in the Field",
+   "venue": "Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.763,
+   "lng": -104.88,
+   "cats": [
+    "family",
+    "food",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-26"
+   ],
+   "when": "evening",
+   "hrs": "5 to 9 PM",
+   "pa": 10,
+   "pk": 10,
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "$10 per person build-your-own s’mores kit ($12 gluten free)",
+   "expect": "Roast s’mores around a fire in The Field. Easy family add-on to a Stanley dinner.",
+   "src": "https://www.stanleymarketplace.com/all-events/smores-in-the-field-re649",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "stanley-swing",
+   "name": "Mercury Cafe on Tour swing dance",
+   "venue": "Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.763,
+   "lng": -104.88,
+   "cats": [
+    "music",
+    "active",
+    "community"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "3 to 6 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 3,
+   "deal": "Free (donations welcome)",
+   "expect": "Social swing and lindy hop to live jazz. No partner or class needed, and all ages are welcome.",
+   "src": "https://www.stanleymarketplace.com/all-events/mercury-cafe-on-tour-wn2j7-cl59k",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "stanley-clauses",
+   "name": "Cookies with the Clauses",
+   "venue": "Friends of Friends, Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.763,
+   "lng": -104.88,
+   "cats": [
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "Noon to 1:30 PM (5 and under), 2 to 3:30 PM (5 and up), 4 to 6 PM (all ages)",
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Price not stated",
+   "expect": "Santa and Mrs. Claus visit for cookie decorating and family photos, in age-based sessions.",
+   "src": "https://www.stanleymarketplace.com/all-events/cookies-with-the-clauses",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "stanley-maker-lab",
+   "name": "Holiday Maker Lab",
+   "venue": "MindCraft, Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.763,
+   "lng": -104.88,
+   "cats": [
+    "family",
+    "arts",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "when": "day",
+   "hrs": "9 AM to noon and 1 to 4 PM",
+   "pk": 70,
+   "minAge": 5,
+   "crowd": 1,
+   "energy": 2,
+   "deal": "$70 per kid per session ($65 Tuesday afternoon); ages 5 to 15",
+   "expect": "A winter-break drop-off session making fused glass ornaments, gingerbread houses, 3D-pen cookies and toys.",
+   "src": "https://www.stanleymarketplace.com/all-events/holiday-maker-lab",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "werks-swap",
+   "name": "Free clothing swap",
+   "venue": "The Werks",
+   "town": "Wheat Ridge",
+   "lat": 39.77,
+   "lng": -105.08,
+   "cats": [
+    "community"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "11 AM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Free; RSVP list was almost full",
+   "expect": "Bring clothes, take clothes. Spots were nearly gone on the RSVP page.",
+   "src": "https://www.eventbrite.ca/o/112626437731",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "werks-turns-2",
+   "name": "The Werks turns 2 party",
+   "venue": "The Werks",
+   "town": "Wheat Ridge",
+   "lat": 39.77,
+   "lng": -105.08,
+   "cats": [
+    "community",
+    "food"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "1 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 3,
+   "deal": "Free",
+   "expect": "The food hall’s second anniversary party. Details beyond the time aren’t posted.",
+   "src": "https://www.eventbrite.ca/o/112626437731",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "werks-magic",
+   "name": "Wednesdays are Magic",
+   "venue": "The Werks",
+   "town": "Wheat Ridge",
+   "lat": 39.77,
+   "lng": -105.08,
+   "cats": [
+    "family",
+    "arts"
+   ],
+   "dates": [
+    "2027-01-06"
+   ],
+   "when": "evening",
+   "hrs": "6 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 2,
+   "deal": "Free",
+   "expect": "A free magic night at the food hall. The listing gives few details.",
+   "src": "https://www.eventbrite.ca/o/112626437731",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "longmont-frida",
+   "name": "“Frida Kahlo: An Intimate Portrait”",
+   "venue": "Longmont Museum",
+   "town": "Longmont",
+   "lat": 40.15,
+   "lng": -105.1,
+   "cats": [
+    "arts"
+   ],
+   "to": "2027-01-31",
+   "when": "day",
+   "hrs": "Museum hours",
+   "pa": 12,
+   "pk": 8,
+   "crowd": 2,
+   "energy": 1,
+   "deal": "$12 adults, $8 kids; members free",
+   "expect": "Ninety-eight photographs from Kahlo’s private albums, plus handwritten letters and notes. A quiet gallery visit; winter-break weekdays can be busier.",
+   "src": "https://longmontcolorado.gov/museum/exhibitions/frida-kahlo-an-intimate-portrait/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "longmont-winter-bingo",
+   "name": "Winter Reading BINGO",
+   "venue": "Longmont Public Library",
+   "town": "Longmont",
+   "lat": 40.165,
+   "lng": -105.1,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "to": "2027-01-31",
+   "when": "day",
+   "hrs": "Boards from 9 AM Dec 18; kids and teens through Jan 4, adults through Jan 31",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Free; prizes for each BINGO, and adults who black out the card enter a $50 gift card drawing",
+   "expect": "A winter-break reading challenge for kids, teens and adults. Pick up a board at the library.",
+   "src": "https://longmontcolorado.gov/event/winter-reading-bingo-begins/",
+   "checked": "2026-12-17",
+   "from": "2026-12-18"
+  },
+  {
+   "id": "longmont-teen-try",
+   "name": "Teen Try It Out",
+   "venue": "Longmont Public Library",
+   "town": "Longmont",
+   "lat": 40.165,
+   "lng": -105.1,
+   "cats": [
+    "arts",
+    "family"
+   ],
+   "dates": [
+    "2027-01-04"
+   ],
+   "when": "evening",
+   "hrs": "6 to 7:30 PM",
+   "minAge": 11,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "No registration; supplies while they last; grades 6 to 12",
+   "expect": "A self-paced monthly night where teens try something new, like watercolor or tarot.",
+   "src": "https://longmontcolorado.gov/event/teen-try-it-out-7/2027-01-04/",
+   "img": "https://longmontcolorado.gov/wp-content/uploads/2026/06/teen-try-it-out-programs.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "erie-winter-craft",
+   "name": "Winter Wonderland family craft",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.039,
+   "lng": -105.047,
+   "cats": [
+    "family",
+    "arts",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "1 to 2 PM and 2:45 to 3:45 PM",
+   "trust": "tip",
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Price not stated",
+   "expect": "Families build a shared winter scene together. Seen only on sites that copy the library calendar, so confirm with the library.",
+   "src": "https://highplains.libcal.com/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "erie-needle-felt",
+   "name": "Needle felting a bird (adults)",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.039,
+   "lng": -105.047,
+   "cats": [
+    "arts"
+   ],
+   "dates": [
+    "2026-12-28"
+   ],
+   "when": "evening",
+   "hrs": "5 to 7 PM",
+   "trust": "tip",
+   "kids": 0,
+   "minAge": 18,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Registration required (one listing says free)",
+   "expect": "Learn basic needle felting by making a bird in your color. A teen session runs Dec 29, 2 to 4 PM. Seen only on calendar copies, so confirm with the library.",
+   "src": "https://highplains.libcal.com/event/15523227",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "laf-assemblage",
+   "name": "Assemblage workshop with Joy Redstone",
+   "venue": "The Collective",
+   "town": "Lafayette",
+   "lat": 39.997,
+   "lng": -105.09,
+   "cats": [
+    "arts",
+    "family"
+   ],
+   "dates": [
+    "2027-01-08"
+   ],
+   "when": "day",
+   "hrs": "4 to 6 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Free with registration; under 12 with an adult",
+   "expect": "A beginner-friendly workshop making a small framed piece from found objects. Materials provided, and you can bring keepsakes.",
+   "src": "https://engage.lafayetteco.gov/ActivityRegistration/d253285c-cf3f-4008-9000-895ba1e0ac05",
+   "img": "https://offeromt.azureedge.net/activity-profile-photos/4f646798-4aa8-4a64-9d74-c7bccf989291.jpg",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "laf-glowforge",
+   "name": "Glowforge ornaments (Older Adult Learning Club)",
+   "venue": "Lafayette Public Library",
+   "town": "Lafayette",
+   "lat": 39.993,
+   "lng": -105.098,
+   "cats": [
+    "arts",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-17"
+   ],
+   "when": "day",
+   "hrs": "1 to 3 PM",
+   "kids": 0,
+   "minAge": 50,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Register through the Senior Center (price not stated); ages 50 and up",
+   "expect": "Make winter ornaments on the library’s laser cutter.",
+   "src": "https://colafayetteweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=68409401&InterfaceParameter=WebTrac",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sup-night-hike",
+   "name": "Coyote Ridge night hike",
+   "venue": "South Pool parking lot",
+   "town": "Superior",
+   "lat": 39.935,
+   "lng": -105.165,
+   "cats": [
+    "outdoors",
+    "active",
+    "family"
+   ],
+   "dates": [
+    "2027-01-07"
+   ],
+   "when": "evening",
+   "hrs": "7 to 9 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 1,
+   "energy": 2,
+   "indoor": 0,
+   "deal": "Free; all ages; weather dependent",
+   "expect": "About 2 miles with roughly 300 feet of climbing in the dark. Bring a headlamp and warm layers.",
+   "src": "https://content.govdelivery.com/attachments/COSUPERIOR/2026/11/30/file_attachments/3875393/2027%20SUP_Rec%20Guide_Winter-Spring_FINAL-accessible.pdf",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sup-breathwork",
+   "name": "Breathwork and sound experience",
+   "venue": "Superior Community Center",
+   "town": "Superior",
+   "lat": 39.951,
+   "lng": -105.16,
+   "cats": [
+    "active"
+   ],
+   "dates": [
+    "2027-01-10"
+   ],
+   "when": "day",
+   "hrs": "3 to 5 PM",
+   "pa": 20,
+   "minAge": 15,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "$20; ages 15 and up",
+   "expect": "A guided breathwork session with a live soundscape. Calm and small.",
+   "src": "https://content.govdelivery.com/attachments/COSUPERIOR/2026/11/30/file_attachments/3875393/2027%20SUP_Rec%20Guide_Winter-Spring_FINAL-accessible.pdf",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "sup-2am-talk",
+   "name": "“Awake Again at 2 AM?” talk",
+   "venue": "Superior Community Center",
+   "town": "Superior",
+   "lat": 39.951,
+   "lng": -105.16,
+   "cats": [
+    "community"
+   ],
+   "dates": [
+    "2027-01-14"
+   ],
+   "when": "evening",
+   "hrs": "5:30 to 6:45 PM",
+   "pa": 0,
+   "kids": 0,
+   "minAge": 18,
+   "crowd": 1,
+   "energy": 1,
+   "deal": "Free; ages 18 and up",
+   "expect": "A lecture on why so many people wake up at 2 AM.",
+   "src": "https://content.govdelivery.com/attachments/COSUPERIOR/2026/11/30/file_attachments/3875393/2027%20SUP_Rec%20Guide_Winter-Spring_FINAL-accessible.pdf",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "broomfield-senior-fair",
+   "name": "Senior Connections programs and services fair",
+   "venue": "Broomfield Community Center",
+   "town": "Broomfield",
+   "lat": 39.926,
+   "lng": -105.067,
+   "cats": [
+    "community"
+   ],
+   "dates": [
+    "2027-01-08"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM",
+   "pa": 0,
+   "pk": 0,
+   "crowd": 2,
+   "energy": 1,
+   "deal": "Free",
+   "expect": "City and county departments show their resources for older adults. Useful for caregivers too.",
+   "src": "https://www.broomfield.org/DocumentCenter/View/47361/2027-Spring-Program-Guide_B-REx",
+   "checked": "2026-12-17"
   }
  ]
 }
