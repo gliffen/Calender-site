@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "window": {
-  "from": "2026-12-17",
-  "to": "2027-01-14"
+  "from": "2026-12-18",
+  "to": "2027-01-15"
  },
  "notes": "Edited daily by a scheduled Claude task. See TASK.md for the schema and rules.",
  "events": [
@@ -22,7 +22,7 @@
     6
    ],
    "when": "day",
-   "hrs": "Start 11 AM to 1 PM, 2 hours",
+   "hrs": "11 AM to 3 PM, Sat and Sun",
    "pa": 15.99,
    "pk": 15.99,
    "kids": 1,
@@ -31,10 +31,11 @@
    "energy": 3,
    "indoor": 1,
    "trust": "v",
-   "deal": "2 hours unlimited bowling, shoes included, $15.99 per person",
+   "deal": "Unlimited bowling with shoes included, $15.99 per person, plus food and drink specials",
    "expect": "Weekend late-morning lanes are mostly families with young kids, so it’s loud and busy by noon. Walk-in only, so arrive near 11 to get a lane. Arcade and food cost extra and add up fast.",
    "src": "https://www.luckystrikeent.com/en/location/lucky-strike-wheat-ridge",
-   "img": "https://images.ctfassets.net/6gvyj3hhelpa/2LSVBK3lX11TMA67D5YPqW/4b2be84dbb4568b1cd2a139d99c26151/open-graph.jpg"
+   "img": "https://images.ctfassets.net/6gvyj3hhelpa/2LSVBK3lX11TMA67D5YPqW/4b2be84dbb4568b1cd2a139d99c26151/open-graph.jpg",
+   "checked": "2026-12-18"
   },
   {
    "id": "ls-westminster-weeknight",
@@ -65,13 +66,14 @@
    "energy": 2,
    "indoor": 1,
    "trust": "v",
-   "deal": "Unlimited bowling with shoes for $19.99 per person (the deal behind the “$20 Tuesday” tip)",
+   "deal": "Unlimited bowling with shoes included, $19.99 per person, plus food and drink specials (the deal behind the “$20 Tuesday” tip)",
    "expect": "Quiet weeknights mean little or no wait for a lane. Later it turns into more of an adult hangout with music and drinks, so families do best right at the start. Walk-in only; some specials don’t include shoes.",
-   "src": "https://www.bowlero.com/location/bowlero-englewood/specials"
+   "src": "https://www.luckystrikeent.com/en/location/lucky-strike-westminster",
+   "checked": "2026-12-18"
   },
   {
    "id": "ls-northfield-monday",
-   "name": "Night Strike Mondays",
+   "name": "Night Strike unlimited bowling",
    "venue": "Lucky Strike Northfield",
    "town": "Denver (Central Park)",
    "lat": 39.785,
@@ -81,22 +83,25 @@
     "night"
    ],
    "days": [
-    1
+    0,
+    1,
+    2,
+    3,
+    4
    ],
    "when": "evening",
-   "hrs": "From 8 PM",
-   "pa": 19.99,
-   "pk": null,
-   "kids": 0,
-   "minAge": 21,
+   "hrs": "Mon to Thu from 7 PM, Sun from 6 PM",
+   "pa": 21.99,
+   "pk": 21.99,
    "crowd": 2,
    "energy": 3,
    "indoor": 1,
-   "trust": "tip",
-   "deal": "Unlimited bowling for $19.99",
-   "expect": "A late-night adult crowd; many Lucky Strike centers go 21+ in the evening, so check before bringing anyone younger. Mondays are usually the emptiest night.",
+   "trust": "v",
+   "deal": "Unlimited bowling with shoes included, $21.99 per person, plus food and drink specials",
+   "expect": "Walk-in only, so lanes depend on availability. Lucky Strike’s page lists no age rules for Night Strike, so call ahead if you’re bringing kids late.",
    "src": "https://luckystrikeent.com/en/location/lucky-strike-northfield",
-   "img": "https://images.ctfassets.net/6gvyj3hhelpa/2LSVBK3lX11TMA67D5YPqW/4b2be84dbb4568b1cd2a139d99c26151/open-graph.jpg"
+   "img": "https://images.ctfassets.net/6gvyj3hhelpa/2LSVBK3lX11TMA67D5YPqW/4b2be84dbb4568b1cd2a139d99c26151/open-graph.jpg",
+   "checked": "2026-12-18"
   },
   {
    "id": "boulder-social-trivia",
@@ -113,7 +118,7 @@
     2
    ],
    "when": "evening",
-   "hrs": "Trivia night; happy hour weekdays 2 to 5 PM",
+   "hrs": "Trivia 7 to 9 PM; happy hour weekdays 2 to 5 PM",
    "pa": 15,
    "pk": 10,
    "kids": 1,
@@ -124,7 +129,8 @@
    "trust": "v",
    "deal": "$10 pizzas, $5 Bavarian pretzels, $5 select beers during Geeks Who Drink trivia",
    "expect": "A big, loud sports-bar room. Trivia teams are mostly twenty- and thirty-somethings. Fine for an early dinner with kids, better for adults once trivia starts.",
-   "src": "https://diningout.com/denver/food-and-drink-deals-boulder/"
+   "src": "https://diningout.com/denver/food-and-drink-deals-boulder/",
+   "checked": "2026-12-18"
   },
   {
    "id": "post-lafayette-burger",
@@ -242,7 +248,7 @@
     1
    ],
    "when": "evening",
-   "hrs": "All night Mon; 4 to 6 PM other days",
+   "hrs": "Mon 3:30 PM to close; other days 3:30 to 6 PM",
    "pa": 35,
    "pk": null,
    "kids": 0,
@@ -250,10 +256,11 @@
    "crowd": 2,
    "energy": 3,
    "indoor": 1,
-   "trust": "tip",
-   "deal": "Happy hour pricing on oysters and seafood all night",
+   "trust": "v",
+   "deal": "Happy hour pricing all night on Mondays, including oysters from $2 each",
    "expect": "A busy, upbeat bar crowd on Pearl Street, mostly adults on dates or with friends. Not set up for kids; happy hour is at the bar.",
-   "src": "https://yourboulder.com/?p=46506"
+   "src": "https://jaxfishhouse.com/boulder",
+   "checked": "2026-12-18"
   },
   {
    "id": "half-fast-hh",
@@ -284,9 +291,10 @@
    "energy": 2,
    "indoor": 1,
    "trust": "tip",
-   "deal": "$1.50 off every sandwich, pitcher specials",
+   "deal": "$1.50 off every sandwich, all pitchers and all draft beers 3 to 6 PM daily, plus a $6 pitcher special each day",
    "expect": "A CU student hangout, very casual and cheap, usually with a game on. Fine with kids in the afternoon.",
-   "src": "https://www.milehighonthecheap.com/food-drink-restaurant-deals-denver/"
+   "src": "https://www.milehighonthecheap.com/daily-food-drink-deals",
+   "checked": "2026-12-18"
   },
   {
    "id": "curry-n-kebob",
@@ -323,38 +331,6 @@
    "src": "https://milehighonthecheap.com/daily-food-drink-deals"
   },
   {
-   "id": "upslope-lunch",
-   "name": "Brewery lunch happy hour",
-   "venue": "Upslope Brewing",
-   "town": "Boulder",
-   "lat": 40.021,
-   "lng": -105.218,
-   "cats": [
-    "food",
-    "night"
-   ],
-   "days": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "when": "day",
-   "hrs": "11 AM to 2 PM, Mon to Fri",
-   "pa": 7,
-   "pk": 0,
-   "kids": 1,
-   "minAge": 0,
-   "crowd": 1,
-   "energy": 1,
-   "indoor": 1,
-   "trust": "tip",
-   "deal": "Happy hour pricing on beer (21+)",
-   "expect": "Laid-back taproom, often remote workers and cyclists at midday. Food usually comes from a truck, so check before you arrive hungry.",
-   "src": "https://yourboulder.com/?p=46506"
-  },
-  {
    "id": "bartaco-hh",
    "name": "Taco happy hour",
    "venue": "Bartaco",
@@ -373,7 +349,7 @@
     5
    ],
    "when": "evening",
-   "hrs": "3 to 6 PM weekdays; late-night Mon to Thu",
+   "hrs": "3 to 6 PM weekdays; late night from 9:30 PM, Mon to Thu",
    "pa": 18,
    "pk": 10,
    "kids": 1,
@@ -382,9 +358,10 @@
    "energy": 3,
    "indoor": 1,
    "trust": "tip",
-   "deal": "Weekday happy hour plus a late-night happy hour Monday to Thursday",
+   "deal": "Weekday happy hour 3 to 6 PM, plus a late-night happy hour Mon to Thu with $8 cocktails and small bites",
    "expect": "Bright, buzzy and popular with groups of friends. Families fit in early; late-night skews to a younger adult crowd.",
-   "src": "https://diningout.com/denver/food-and-drink-deals-boulder/"
+   "src": "https://diningout.com/denver/food-and-drink-deals-boulder/",
+   "checked": "2026-12-18"
   },
   {
    "id": "corner-bar-hh",
@@ -398,16 +375,14 @@
     "night"
    ],
    "days": [
-    0,
     1,
     2,
     3,
     4,
-    5,
-    6
+    5
    ],
    "when": "evening",
-   "hrs": "3 to 6 PM",
+   "hrs": "3 to 6 PM, Mon to Fri",
    "pa": 22,
    "pk": null,
    "kids": 0,
@@ -418,7 +393,8 @@
    "trust": "tip",
    "deal": "Happy hour food and drink specials",
    "expect": "A grown-up, conversational hotel bar. Good for a quiet drink before dinner downtown.",
-   "src": "https://milehighonthecheap.com/daily-food-drink-deals"
+   "src": "https://milehighonthecheap.com/daily-food-drink-deals",
+   "checked": "2026-12-18"
   },
   {
    "id": "western-wonderland",
@@ -598,9 +574,10 @@
    "energy": 1,
    "indoor": 1,
    "trust": "v",
-   "deal": "Free; live music, appetizers, art stations, a recovery documentary",
+   "deal": "Free; live music, heavy appetizers, art stations, a recovery documentary; cash bar",
    "expect": "A remembrance evening for people affected by the Marshall Fire, five years on. Reflective rather than a party, with family art stations and adult ones. The town asked for RSVPs by Dec 1, so check whether walk-ins are welcome.",
-   "src": "https://www.superiorcolorado.gov/Community/Calendars/Events/Marshall-Fire-5-Year-Resilience-Celebration"
+   "src": "https://www.superiorcolorado.gov/Community/Calendars/Events/Marshall-Fire-5-Year-Resilience-Celebration",
+   "checked": "2026-12-18"
   },
   {
    "id": "boulder-jingle-jam",
@@ -672,7 +649,8 @@
    "trust": "v",
    "deal": "Free, no registration",
    "expect": "A drop-in tabletop group in a library meeting room, open to tweens, teens, adults and families. Small and welcoming to beginners. Under-12s need an adult with them.",
-   "src": "https://compass.broomfield.org/events/week/2026/12/20?page=0"
+   "src": "https://compass.broomfield.org/events/week/2026/12/20?page=0",
+   "checked": "2026-12-18"
   },
   {
    "id": "broomfield-inventhq-22",
@@ -708,7 +686,8 @@
    "trust": "v",
    "deal": "Free; sign a one-time online waiver",
    "expect": "Hands-on maker tools in a quiet library space. Good for curious kids and tinkerers; not an event with a program, just open hours. Under-12s need an adult.",
-   "src": "https://compass.broomfield.org/events/week/2026/12/20?page=0"
+   "src": "https://compass.broomfield.org/events/week/2026/12/20?page=0",
+   "checked": "2026-12-18"
   },
   {
    "id": "broomfield-inventhq-26",
@@ -1328,7 +1307,7 @@
    "deal": "Free",
    "expect": "A small-town park display, quiet on weeknights. Best as part of a day trip to Estes and Rocky Mountain National Park.",
    "src": "https://www.visitestespark.com/events-calendar/holidays/",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "cos-magic-of-lights",
@@ -1626,42 +1605,6 @@
    "src": "https://www.axios.com/local/colorado-springs/2026/11/29/colorado-springs-holiday-guide-2026-christmas-hanukkah-holiday-events"
   },
   {
-   "id": "scfd-plains",
-   "name": "Free day: Plains Conservation Center",
-   "venue": "Denver Botanic Gardens at Plains Conservation Center",
-   "town": "Aurora",
-   "lat": 39.63,
-   "lng": -104.72,
-   "cats": [
-    "outdoors",
-    "family"
-   ],
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "from": "2026-12-17",
-   "to": "2026-12-17",
-   "when": "day",
-   "hrs": "10 AM to 3 PM",
-   "pa": 0,
-   "pk": 0,
-   "kids": 1,
-   "minAge": 0,
-   "crowd": 1,
-   "energy": 1,
-   "indoor": 0,
-   "trust": "v",
-   "deal": "Free admission (SCFD free day)",
-   "expect": "Open prairie with a few historic structures. Quiet and windy in winter; bring layers.",
-   "src": "https://scfd.org/find-culture/free-days/"
-  },
-  {
    "id": "scfd-four-mile",
    "name": "Free day: Four Mile Historic Park",
    "venue": "Four Mile Historic Park",
@@ -1695,8 +1638,10 @@
    "indoor": 0,
    "trust": "v",
    "deal": "Free daytime admission (SCFD free day)",
-   "expect": "Denver’s oldest standing house and a small farm setting. Low-key; about an hour.",
-   "src": "https://scfd.org/find-culture/free-days/"
+   "expect": "Denver’s oldest standing house on a 12-acre farm site, with animals, live blacksmithing and guided house tours. Low-key; bring a picnic if the weather allows.",
+   "src": "https://www.fourmilepark.org/event/scfd-free-admission-day/2026-12-18/",
+   "checked": "2026-12-18",
+   "img": "https://www.fourmilepark.org/wp-content/uploads/2026/05/Photo-4-blacksmith-683x1024.jpg"
   },
   {
    "id": "scfd-sheridan-family",
@@ -1729,9 +1674,9 @@
    "crowd": 2,
    "energy": 2,
    "indoor": 1,
-   "trust": "v",
+   "trust": "tip",
    "deal": "Free (SCFD free night)",
-   "expect": "A rec-center family night with activities for kids. Expect mostly local families with young children.",
+   "expect": "A rec-center family night with activities for kids. Expect mostly local families with young children. SCFD lists this date, but the organizer’s own description says these nights run June to September, so confirm first.",
    "src": "https://scfd.org/find-culture/free-days/"
   },
   {
@@ -1768,7 +1713,8 @@
    "trust": "v",
    "deal": "Free exhibit hall; $5 off guided bus tours",
    "expect": "Real dinosaur tracks on an outdoor ridge. Dino-loving kids adore it; it’s cold and exposed in December.",
-   "src": "https://scfd.org/find-culture/free-days/"
+   "src": "https://scfd.org/find-culture/free-days/",
+   "checked": "2026-12-18"
   },
   {
    "id": "scfd-buffalo-bill",
@@ -1905,8 +1851,8 @@
    "trust": "tip",
    "deal": "Half-price games Sundays and Wednesdays (not VR, The Arena, Game Suites, Human Crane or photo booths); a Power Card activation fee may apply",
    "expect": "Loud, bright and busy, especially Sunday afternoons. Many locations require under-18s to be with an adult in the evening. Check your nearest location takes part.",
-   "src": "https://www.daveandbusters.com/us/en/play/arcade",
-   "checked": "2026-12-16"
+   "src": "https://www.daveandbusters.com/us/en/play/half-price-games-sun-thur",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-johns-table",
@@ -1935,7 +1881,8 @@
    "trust": "tip",
    "deal": "Free kid’s meal (up to $10) with each adult entrée",
    "expect": "A neighborhood spot right next to Superior. Relaxed and family-friendly.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-rmtg",
@@ -1963,7 +1910,8 @@
    "trust": "tip",
    "deal": "Kids 12 and under eat free with an adult entrée",
    "expect": "A casual taproom-style restaurant; easygoing with kids around.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-ghost-box",
@@ -1991,7 +1939,8 @@
    "trust": "tip",
    "deal": "Free cheese pizza with a large Detroit or wood-fired pizza",
    "expect": "Casual pizza spot in Old Town Lafayette. A cheap, easy Monday dinner.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-3-margaritas",
@@ -2019,7 +1968,8 @@
    "trust": "tip",
    "deal": "Kids eat free with an adult entrée, plus balloon twisting and magic",
    "expect": "Lively and kid-heavy on Mondays, which is the point. Not the place for a quiet dinner.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-attic",
@@ -2047,7 +1997,8 @@
    "trust": "tip",
    "deal": "Kids eat free with an adult entrée",
    "expect": "A Pearl Street-area bar and restaurant. Family-friendly earlier in the evening.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-georgia-boys",
@@ -2075,7 +2026,8 @@
    "trust": "tip",
    "deal": "Kids’ meals 50% off with an adult entrée (up to 2 per entrée)",
    "expect": "Counter-service Southern BBQ; casual and quick.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-mojo",
@@ -2103,7 +2055,8 @@
    "trust": "tip",
    "deal": "Kids 9 and under eat free with an adult entrée",
    "expect": "A small-town taqueria at the foot of the mountains. Laid-back.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-red-robin",
@@ -2129,9 +2082,10 @@
    "energy": 2,
    "indoor": 1,
    "trust": "tip",
-   "deal": "Kids 11 and under get 50% off with a minimum purchase",
+   "deal": "Kids 11 and under get 50% off with a minimum purchase, dine-in or to-go with promo code KIDSMEAL50",
    "expect": "Predictable chain burgers; busy but kid-proof.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-grey-rock",
@@ -2160,7 +2114,8 @@
    "trust": "tip",
    "deal": "Kids eat free with a regular-price adult meal",
    "expect": "A sports grill with games on; casual and family-friendly.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "kef-stuft",
@@ -2188,7 +2143,8 @@
    "trust": "tip",
    "deal": "$1 kids’ meals for 12 and under",
    "expect": "A busy Old Town burger bar. Good if you’re already up north.",
-   "src": "https://www.milehighonthecheap.com/kids-eat-free"
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
   },
   {
    "id": "nye-denver",
@@ -2593,29 +2549,6 @@
    "checked": "2026-12-17"
   },
   {
-   "id": "lou-home-heart",
-   "name": "Home & Heart: 5 Years After the Marshall Fire",
-   "venue": "Louisville Public Library",
-   "town": "Louisville",
-   "lat": 39.978,
-   "lng": -105.131,
-   "cats": [
-    "community"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "evening",
-   "hrs": "6 PM",
-   "pa": 0,
-   "pk": 0,
-   "crowd": 2,
-   "energy": 1,
-   "deal": "Free",
-   "expect": "A reflective gathering, not a festive one. It’s separate from Superior’s Dec 18 remembrance evening.",
-   "src": "https://www.louisvilleco.gov/library/news-events/library-news/"
-  },
-  {
    "id": "lou-camp-cozy",
    "name": "Camp Cozy (winter-break camp)",
    "venue": "Louisville Recreation & Senior Center",
@@ -2977,33 +2910,6 @@
    "src": "https://allevents.in/louisville-co/all"
   },
   {
-   "id": "core-canvas",
-   "name": "Core & Canvas",
-   "venue": "Art Major Studio",
-   "town": "Louisville",
-   "lat": 39.98,
-   "lng": -105.13,
-   "cats": [
-    "arts",
-    "active"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "evening",
-   "hrs": "Evening",
-   "pa": 0,
-   "kids": 0,
-   "minAge": 21,
-   "crowd": 1,
-   "energy": 2,
-   "trust": "tip",
-   "deal": "Free 21+ Pilates-and-painting night",
-   "expect": "A small studio session mixing a light workout with painting. Social and relaxed.",
-   "src": "https://allevents.in/louisville-co/all",
-   "checked": "2026-12-17"
-  },
-  {
    "id": "jasmine-nye",
    "name": "New Year’s Eve garden party",
    "venue": "The Jasmine Bar",
@@ -3128,29 +3034,6 @@
    "src": "https://www.lafayetteco.gov/calendar.aspx"
   },
   {
-   "id": "laf-tradiciones",
-   "name": "Tradiciones bilingual storytime",
-   "venue": "Lafayette Public Library",
-   "town": "Lafayette",
-   "lat": 39.993,
-   "lng": -105.098,
-   "cats": [
-    "family",
-    "holiday"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "day",
-   "hrs": "Morning",
-   "pa": 0,
-   "pk": 0,
-   "energy": 1,
-   "deal": "Free",
-   "expect": "Holiday traditions in Spanish and English for young kids.",
-   "src": "https://www.lafayetteco.gov/calendar.aspx"
-  },
-  {
    "id": "laf-latkes",
    "name": "Latkes and Lights Hanukkah storytime",
    "venue": "Lafayette Public Library",
@@ -3194,30 +3077,6 @@
    "energy": 3,
    "deal": "Free",
    "expect": "A short, lively bilingual bingo game for families.",
-   "src": "https://www.lafayetteco.gov/calendar.aspx"
-  },
-  {
-   "id": "laf-books-brews",
-   "name": "Books & Brews YA book club",
-   "venue": "Odd13 Brewing",
-   "town": "Lafayette",
-   "lat": 39.997,
-   "lng": -105.089,
-   "cats": [
-    "community"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "evening",
-   "hrs": "Evening",
-   "pa": 0,
-   "kids": 0,
-   "minAge": 21,
-   "crowd": 1,
-   "energy": 1,
-   "deal": "Free library book club, 21+",
-   "expect": "A small group of adults who read young-adult novels, meeting over beers. Read the book first.",
    "src": "https://www.lafayetteco.gov/calendar.aspx"
   },
   {
@@ -3458,34 +3317,6 @@
    "expect": "A small neighborhood rink in a park, busy with families over the break. The cheapest rink near Superior once you count skate rental.",
    "src": "https://www.erieco.gov/icerink",
    "img": "https://www.erieco.gov/ImageRepository/Document?documentID=21456"
-  },
-  {
-   "id": "erie-sponsor-skate",
-   "name": "Sponsor Skate",
-   "venue": "Erie Ice Rink, Coal Creek Park",
-   "town": "Erie",
-   "lat": 40.046,
-   "lng": -105.051,
-   "cats": [
-    "family",
-    "active",
-    "outdoors"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "evening",
-   "hrs": "5 to 7:45 PM",
-   "pa": 0,
-   "pk": 0,
-   "indoor": 0,
-   "crowd": 3,
-   "trust": "v",
-   "deal": "Free for the first 100 skaters, rental included (sponsored by Allo Fiber)",
-   "expect": "The town’s free sponsored skate night at the Coal Creek Park rink. Only the first 100 skaters get in free, so arrive early.",
-   "src": "https://www.erieco.gov/Calendar.aspx?EID=5530",
-   "img": "https://www.erieco.gov/ImageRepository/Document?documentID=21456",
-   "checked": "2026-12-17"
   },
   {
    "id": "erie-country-skate",
@@ -3810,15 +3641,16 @@
     "active",
     "outdoors"
    ],
-   "hrs": "Open almost daily over the break",
+   "hrs": "Public skate Dec 18 to 20, 1 to 6 PM; Dec 21 and 22, 10 AM to 5 PM; Dec 23, 10 AM to 6 PM; Dec 24, 10 AM to 4 PM; closed Dec 25",
    "pa": 14,
    "pk": 12.75,
    "indoor": 0,
-   "trust": "tip",
+   "trust": "v",
    "deal": "$14 adults, $12.75 kids (non-resident); residents pay less",
    "expect": "A covered outdoor rink in a city park. The city’s page contradicts itself on whether skate rental is included.",
    "src": "https://longmontcolorado.gov/recreation-services/activities/ice-skating/",
-   "img": "https://longmontcolorado.gov/wp-content/uploads/2024/08/Ice_skates_on_wall.jpg"
+   "img": "https://longmontcolorado.gov/wp-content/uploads/2024/08/Ice_skates_on_wall.jpg",
+   "checked": "2026-12-18"
   },
   {
    "id": "longmont-holiday-skate",
@@ -3861,14 +3693,13 @@
    ],
    "when": "evening",
    "hrs": "4:30 to 6:30 PM",
-   "pa": 0,
-   "pk": 0,
    "indoor": 0,
    "crowd": 1,
    "energy": 1,
-   "deal": "Free county open-space program",
+   "deal": "County open-space program; register on the county page (cost not stated)",
    "expect": "A guided walk at dusk around open-space ponds. Cold and quiet; bring a headlamp and layers.",
-   "src": "https://bouldercounty.gov/event/winter-solstice-night-walk-at-pella-crossing/"
+   "src": "https://bouldercounty.gov/event/winter-solstice-night-walk",
+   "checked": "2026-12-18"
   },
   {
    "id": "bcpos-solstice-walden",
@@ -3894,33 +3725,6 @@
    "deal": "Free county open-space program",
    "expect": "A guided walk at dusk around open-space ponds. Cold and quiet; bring a headlamp and layers.",
    "src": "https://bouldercounty.gov/event/winter-solstice-night-walden-ponds/"
-  },
-  {
-   "id": "bcpos-rabbit-mtn",
-   "name": "Seniors’ hike: Winter at the Preserve",
-   "venue": "Ron Stewart Preserve at Rabbit Mountain",
-   "town": "Lyons",
-   "lat": 40.24,
-   "lng": -105.22,
-   "cats": [
-    "outdoors",
-    "community"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "day",
-   "hrs": "1 to 3 PM",
-   "pa": 0,
-   "kids": 0,
-   "minAge": 18,
-   "indoor": 0,
-   "crowd": 1,
-   "energy": 1,
-   "deal": "Free guided hike for seniors; registration required",
-   "expect": "A moderate hike with some rocky sections where the plains meet the foothills, with a guide talking about winter ecology. Benches along the way; hiking poles recommended.",
-   "src": "https://bouldercounty.gov/event/hikes-for-seniors-winter-at-the-preserve/",
-   "checked": "2026-12-16"
   },
   {
    "id": "chautauqua-solstice",
@@ -4086,7 +3890,8 @@
    "energy": 3,
    "deal": "Comedy night (price not listed)",
    "expect": "Stand-up in the taproom. Assume it’s for adults.",
-   "src": "https://www.averybrewing.com/taproom-events"
+   "src": "https://www.averybrewing.com/taproom-events",
+   "checked": "2026-12-18"
   },
   {
    "id": "lefthand-trivia",
@@ -4380,12 +4185,16 @@
    "dates": [
     "2026-12-19"
    ],
-   "hrs": "Dec 19",
+   "hrs": "11 AM to 1 PM (the listing also says 11 AM to 2 PM)",
    "crowd": 3,
-   "deal": "Free visits with Black Santa",
+   "deal": "Free visits with Black Santa, including a free holiday photo",
    "expect": "A popular, busy family event in a converted airplane hangar full of food stalls.",
    "src": "https://www.stanleymarketplace.com/all-events/santa-visits-every-weekend-pzzg9-xtlth-9l6ya-z69jx",
-   "img": "https://images.squarespace-cdn.com/content/v1/679006ca4ea95535ada3c0bb/1793207405167-55RCQAO832QEJDO6PEZV/IMG_2926.jpg"
+   "img": "https://images.squarespace-cdn.com/content/v1/679006ca4ea95535ada3c0bb/1793207405167-55RCQAO832QEJDO6PEZV/IMG_2926.jpg",
+   "checked": "2026-12-18",
+   "when": "day",
+   "pa": 0,
+   "pk": 0
   },
   {
    "id": "stanley-noon-nye",
@@ -4472,7 +4281,7 @@
     "2026-12-19"
    ],
    "when": "day",
-   "hrs": "Dec 19",
+   "hrs": "10 AM to 2 PM; Santa’s helicopter lands about 10 AM, weather permitting",
    "pa": 25,
    "pk": 18,
    "crowd": 3,
@@ -4480,7 +4289,8 @@
    "deal": "$18 to $25; Santa arrives by helicopter",
    "expect": "A big hit with kids who like aircraft. Arrive early for the helicopter landing.",
    "src": "https://wingsmuseum.org/events/santa-in-the-hangar/",
-   "img": "https://wingsmuseum.org/wp-content/uploads/Santa-in-the-Hangar.gif"
+   "img": "https://wingsmuseum.org/wp-content/uploads/Santa-in-the-Hangar.gif",
+   "checked": "2026-12-18"
   },
   {
    "id": "werks-bingo",
@@ -4636,34 +4446,39 @@
     "outdoors",
     "holiday"
    ],
-   "hrs": "Noon to 9 or 10 PM, Dec 21 to Jan 3",
+   "hrs": "Mon to Thu 4 to 9 PM, Fri 4 to 10 PM, Sat noon to 10 PM, Sun noon to 9 PM; Dec 21 to Jan 3 opens at noon daily; Christmas Eve noon to 4 PM; closed Christmas Day; from Jan 4 open Fri to Sun only",
    "pa": 12,
    "pk": 10,
    "indoor": 0,
-   "deal": "$12 adults / $10 kids for an hour; $8 with your own skates; free for 65+",
+   "deal": "$12 adults, $10 kids 12 and under (skate rental included); $8 with your own skates or military ID; free for 65+",
    "expect": "An outdoor rink surrounded by shops and restaurants. Busy on holiday-break evenings.",
-   "src": "https://belmarcolorado.com/the-rink-at-belmar"
+   "src": "https://belmarcolorado.com/the-rink-at-belmar",
+   "trust": "v",
+   "to": "2027-01-31",
+   "checked": "2026-12-18"
   },
   {
    "id": "commerce-wonderland",
    "name": "Winter Wonderland rink",
-   "venue": "Commerce City",
+   "venue": "Commerce Civic Center",
    "town": "Commerce City",
-   "lat": 39.808,
-   "lng": -104.934,
+   "lat": 39.806,
+   "lng": -104.898,
    "cats": [
     "family",
     "active",
     "outdoors"
    ],
-   "hrs": "Seasonal",
-   "pa": 8,
-   "pk": 8,
+   "hrs": "Mon to Thu 3 to 7 PM, Fri 3 to 9 PM, Sat 11 AM to 9 PM, Sun 11 AM to 7 PM; school holidays from 11 AM; Christmas Eve 11 AM to 4 PM; closed Christmas Day",
+   "pa": 6,
+   "pk": 6,
    "indoor": 0,
-   "trust": "tip",
-   "deal": "$4 with your own skates, $6 to $8 with rental: the cheapest in the metro",
-   "expect": "A no-frills community rink. Confirm the location and hours before you go.",
-   "src": "https://denverite.com/2026/12/11/things-to-do-in-denver-this-weekend-dec-11-13-2026/"
+   "trust": "v",
+   "deal": "$6 weekdays and $8 weekends with skate rental, $4 with your own skates, $24 family pack for 4 with rentals: the cheapest in the metro",
+   "expect": "A no-frills city rink at the Commerce Civic Center. Weather can change the schedule, so check the city’s updates before you go.",
+   "src": "https://www.c3gov.com/WinterWonderland",
+   "to": "2027-01-18",
+   "checked": "2026-12-18"
   },
   {
    "id": "mcgregor-skate",
@@ -4775,12 +4590,13 @@
     "2026-12-20"
    ],
    "when": "day",
-   "hrs": "Dec 20",
+   "hrs": "2:05 PM (doors 1 PM)",
    "crowd": 3,
    "energy": 3,
-   "deal": "Afternoon game, one of the more budget-friendly dates",
+   "deal": "Holiday Matinée vs. Tucson with an ugly sweater and holiday costume contest and a trading card giveaway; ticket prices not stated",
    "expect": "An afternoon game, so it suits younger kids.",
-   "src": "https://www.coloradoeagles.com/games"
+   "src": "https://coloradoeagles.com/upcoming-games",
+   "checked": "2026-12-18"
   },
   {
    "id": "scheels-santa",
@@ -4852,33 +4668,6 @@
    "checked": "2026-12-17"
   },
   {
-   "id": "ullr-parade",
-   "name": "Ullr Fest parade & bonfire",
-   "venue": "Main Street",
-   "town": "Breckenridge",
-   "lat": 39.48,
-   "lng": -106.045,
-   "cats": [
-    "holiday",
-    "outdoors",
-    "night"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "evening",
-   "hrs": "Parade 4 PM",
-   "pa": 0,
-   "pk": 0,
-   "indoor": 0,
-   "crowd": 3,
-   "energy": 3,
-   "deal": "Free",
-   "expect": "A goofy Norse-themed parade and big bonfire; very cold and very crowded.",
-   "src": "https://gobreck.com/experience-breckenridge/festivals-and-events/ullr-fest/",
-   "img": "https://gobreck.com/wp-content/uploads/2018/01/sledding-down-main-street-at-ullr-fest-in-breckenridge.jpg"
-  },
-  {
    "id": "ullr-concert",
    "name": "Ullr Fest free concert (RL Grime)",
    "venue": "Blue River Plaza",
@@ -4894,15 +4683,16 @@
     "2026-12-19"
    ],
    "when": "evening",
-   "hrs": "Dec 19",
+   "hrs": "PHRVA 7 PM, RL Grime 8 PM",
    "pa": 0,
    "pk": 0,
    "indoor": 0,
    "crowd": 3,
    "energy": 3,
-   "deal": "Free; the free Rockstar Energy Open snowboard contest runs the same day",
+   "deal": "Free; the free Rockstar Energy Open snowboard contest runs Dec 18 to 20 at Breckenridge Ski Resort",
    "expect": "An outdoor EDM show packed with a young crowd. Heavy I-70 traffic.",
-   "src": "https://gobreck.com/event/ullr-fest-2"
+   "src": "https://gobreck.com/event/ullr-fest-2",
+   "checked": "2026-12-18"
   },
   {
    "id": "copper-torchlight",
@@ -4954,9 +4744,10 @@
    "indoor": 0,
    "crowd": 3,
    "energy": 2,
-   "deal": "Free to watch",
+   "deal": "Free to watch from the base area; a view party and snowcat tour are ticketed",
    "expect": "A classic ski-town Christmas Eve. Over Berthoud Pass, so check road conditions.",
-   "src": "https://winterparkresort.com/things-to-do/events/torchlight-parade"
+   "src": "https://winterparkresort.com/things-to-do/events/torchlight-parade",
+   "checked": "2026-12-18"
   },
   {
    "id": "wp-nye",
@@ -5573,7 +5364,9 @@
    "deal": "Unlimited bowling with shoes, $17.99 per person",
    "expect": "An old-school neighborhood bowling alley; casual and cheap.",
    "src": "https://www.amf.com/location/amf-northglenn-lanes/specials",
-   "img": "https://images.ctfassets.net/6gvyj3hhelpa/1PgFFbI3G5Un0J92PqXggN/0825b1bba26855ffe89a33f49f37b37c/amf-guy-bowling.jpg"
+   "img": "https://images.ctfassets.net/6gvyj3hhelpa/1PgFFbI3G5Un0J92PqXggN/0825b1bba26855ffe89a33f49f37b37c/amf-guy-bowling.jpg",
+   "trust": "v",
+   "checked": "2026-12-18"
   },
   {
    "id": "ls-denver-nightstrike",
@@ -5597,7 +5390,7 @@
    "hrs": "Mon to Thu from 7 PM, Sun from 6 PM",
    "pa": 24.99,
    "pk": 24.99,
-   "trust": "tip",
+   "trust": "v",
    "deal": "Unlimited bowling with shoes, $24.99 per person",
    "expect": "The flashiest and priciest Night Strike. It often goes 21+ at night, so check before bringing kids.",
    "src": "https://www.luckystrikeent.com/location/lucky-strike-denver/specials",
@@ -5620,9 +5413,11 @@
    "hrs": "All day Tuesday",
    "crowd": 2,
    "energy": 1,
-   "deal": "Discounted tickets, no membership needed",
-   "expect": "Cheap-movie Tuesday, so popular new releases fill up in the evening.",
-   "src": "https://www.milehighonthecheap.com/tuesday-movie-ticket-deals-discounts-denver"
+   "deal": "Discounted tickets (up to 50% off) every Tuesday, no membership needed; no Discount Tuesday on Dec 22 or Dec 29",
+   "expect": "Cheap-movie Tuesday, so popular new releases fill up in the evening. Cinemark skips the discount on Dec 22 and Dec 29, and premium-format upcharges still apply.",
+   "src": "https://cinemark.com/discount-tuesday/",
+   "trust": "v",
+   "checked": "2026-12-18"
   },
   {
    "id": "alamo-tuesday",
@@ -5644,9 +5439,11 @@
    "pk": 7,
    "crowd": 2,
    "energy": 1,
-   "deal": "$7 tickets",
+   "deal": "$7 tickets for regular 2D shows (BFD Tuesdays); excludes special events, 3D and some opening weeks",
    "expect": "Dinner served at your seat, with a strict no-talking rule. Some showings are adults-only.",
-   "src": "https://www.milehighonthecheap.com/tuesday-movie-ticket-deals-discounts-denver"
+   "src": "https://www.milehighonthecheap.com/tuesday-movie-ticket-deals-discounts-denver",
+   "trust": "tip",
+   "checked": "2026-12-18"
   },
   {
    "id": "nwss-parade",
@@ -6633,31 +6430,6 @@
    "checked": "2026-12-17"
   },
   {
-   "id": "laf-glowforge",
-   "name": "Glowforge ornaments (Older Adult Learning Club)",
-   "venue": "Lafayette Public Library",
-   "town": "Lafayette",
-   "lat": 39.993,
-   "lng": -105.098,
-   "cats": [
-    "arts",
-    "holiday"
-   ],
-   "dates": [
-    "2026-12-17"
-   ],
-   "when": "day",
-   "hrs": "1 to 3 PM",
-   "kids": 0,
-   "minAge": 50,
-   "crowd": 1,
-   "energy": 1,
-   "deal": "Register through the Senior Center (price not stated); ages 50 and up",
-   "expect": "Make winter ornaments on the library’s laser cutter.",
-   "src": "https://colafayetteweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=68409401&InterfaceParameter=WebTrac",
-   "checked": "2026-12-17"
-  },
-  {
    "id": "sup-night-hike",
    "name": "Coyote Ridge night hike",
    "venue": "South Pool parking lot",
@@ -6756,6 +6528,1677 @@
    "expect": "City and county departments show their resources for older adults. Useful for caregivers too.",
    "src": "https://www.broomfield.org/DocumentCenter/View/47361/2027-Spring-Program-Guide_B-REx",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "ls-westminster-family",
+   "name": "Family Unlimited bowling",
+   "venue": "Lucky Strike Westminster",
+   "town": "Westminster",
+   "lat": 39.885,
+   "lng": -105.06,
+   "cats": [
+    "family",
+    "active"
+   ],
+   "days": [
+    0,
+    6
+   ],
+   "when": "day",
+   "hrs": "11 AM to 3 PM, Sat and Sun",
+   "pa": 15.99,
+   "pk": 15.99,
+   "kids": 1,
+   "indoor": 1,
+   "crowd": 3,
+   "energy": 3,
+   "trust": "v",
+   "deal": "Unlimited bowling with shoes included, $15.99 per person, plus discounted shareable apps, Craft Lemonades and Dirty Sodas",
+   "expect": "Lucky Strike’s weekend family deal, walk-in only and subject to lane availability. Arcade play is extra.",
+   "src": "https://www.luckystrikeent.com/en/location/lucky-strike-westminster",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "amf-northglenn-family",
+   "name": "Family Unlimited bowling",
+   "venue": "AMF Northglenn Lanes",
+   "town": "Northglenn",
+   "lat": 39.89,
+   "lng": -104.98,
+   "cats": [
+    "family",
+    "active"
+   ],
+   "days": [
+    0,
+    6
+   ],
+   "when": "day",
+   "hrs": "11 AM to 3 PM, Sat and Sun",
+   "pa": 12.99,
+   "pk": 12.99,
+   "kids": 1,
+   "indoor": 1,
+   "crowd": 2,
+   "energy": 3,
+   "trust": "v",
+   "deal": "Unlimited bowling with shoes included, $12.99 per person, plus discounted select appetizers, Craft Lemonades and Dirty Sodas",
+   "expect": "An old-school neighborhood alley with a walk-in-only weekend family special. Discounted apps and drinks run at the same time.",
+   "src": "https://amf.com/location/amf-northglenn-lanes",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "kef-3-margaritas-thornton",
+   "name": "Kids eat free + entertainment",
+   "venue": "3 Margaritas",
+   "town": "Thornton",
+   "lat": 39.886,
+   "lng": -104.947,
+   "cats": [
+    "food",
+    "family"
+   ],
+   "days": [
+    3
+   ],
+   "when": "evening",
+   "hrs": "Wednesdays; entertainment from 6 PM",
+   "pk": 0,
+   "kids": 1,
+   "indoor": 1,
+   "crowd": 2,
+   "energy": 3,
+   "trust": "tip",
+   "deal": "Kids eat free with an adult entrée, plus entertainment from 6 PM (3202 E. 104th Ave.); adult prices not stated",
+   "expect": "The Thornton sister of the Broomfield Monday deal, on Wednesdays instead. Expect a lively, kid-heavy dining room.",
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "kef-texas-roadhouse-longmont",
+   "name": "$3.99 kids’ meals",
+   "venue": "Texas Roadhouse",
+   "town": "Longmont",
+   "lat": 40.152,
+   "lng": -105.137,
+   "cats": [
+    "food",
+    "family"
+   ],
+   "days": [
+    1
+   ],
+   "when": "any",
+   "hrs": "Mondays",
+   "pk": 3.99,
+   "kids": 1,
+   "indoor": 1,
+   "crowd": 3,
+   "energy": 2,
+   "trust": "tip",
+   "deal": "Kids’ meals $3.99 on Mondays (2351 Clover Basin Dr.); conditions not stated",
+   "expect": "A busy chain steakhouse. Confirm with the restaurant before you go, since this comes from a roundup list.",
+   "src": "https://www.milehighonthecheap.com/kids-eat-free",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "sink-hh",
+   "name": "Daily happy hour",
+   "venue": "The Sink",
+   "town": "Boulder (The Hill)",
+   "lat": 40.008,
+   "lng": -105.276,
+   "cats": [
+    "food"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "when": "day",
+   "hrs": "3 to 5 PM daily",
+   "kids": 1,
+   "indoor": 1,
+   "crowd": 2,
+   "energy": 2,
+   "trust": "tip",
+   "deal": "50% off select drinks and $2 off appetizers (1165 13th St.); food prices not stated",
+   "expect": "A Boulder institution on The Hill with graffiti-covered walls and pizza. Drink deals are 21+, but the room is fine for an early family bite.",
+   "src": "https://www.milehighonthecheap.com/daily-food-drink-deals",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "northside-tavern-wings",
+   "name": "99-cent wings Wednesday",
+   "venue": "North Side Tavern",
+   "town": "Broomfield",
+   "lat": 39.927,
+   "lng": -105.034,
+   "cats": [
+    "food"
+   ],
+   "days": [
+    3
+   ],
+   "when": "any",
+   "hrs": "All day Wednesday",
+   "kids": 1,
+   "indoor": 1,
+   "crowd": 2,
+   "energy": 2,
+   "trust": "tip",
+   "deal": "99-cent wings all day Wednesday (12708 Lowell Blvd.)",
+   "expect": "A neighborhood tavern deal from a roundup list; check with the bar for any minimums before you go.",
+   "src": "https://www.milehighonthecheap.com/daily-food-drink-deals",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-best-books-storytime",
+   "name": "Best Books of 2026 Storytime",
+   "venue": "Longmont Public Library",
+   "town": "Longmont",
+   "lat": 40.1665,
+   "lng": -105.1015,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "when": "day",
+   "hrs": "2 to 3 PM",
+   "energy": 1,
+   "crowd": 1,
+   "deal": "Library storytime of the year’s best picture books; price not stated",
+   "expect": "A winter-break storytime the city tags “Certified Cozy,” built around the best kids’ books of 2026. The listing doesn’t give a price or age range.",
+   "src": "https://longmontcolorado.gov/event/best-books-of-2026-storytime/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-family-asl",
+   "name": "Family American Sign Language (ASL) with Instructor",
+   "venue": "Longmont Public Library",
+   "town": "Longmont",
+   "lat": 40.1665,
+   "lng": -105.1015,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "2 to 3 PM",
+   "energy": 1,
+   "crowd": 1,
+   "deal": "Family ASL session with an instructor; price not stated",
+   "expect": "A Sunday afternoon sign language session for families at the main library. The city calendar doesn’t list a price or ages.",
+   "src": "https://longmontcolorado.gov/event/family-american-sign-language/2026-12-20/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-noon-nye-skate",
+   "name": "Noon Year’s Eve skate",
+   "venue": "Longmont Ice Pavilion, Roosevelt Park",
+   "town": "Longmont",
+   "lat": 40.1755,
+   "lng": -105.108,
+   "cats": [
+    "holiday",
+    "family",
+    "active",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "day",
+   "hrs": "Arrive by 11:30 AM for the noon countdown; open skate 10 AM to 4 PM",
+   "indoor": 0,
+   "energy": 2,
+   "deal": "Regular skate admission (amount not stated in the guide); party favors included",
+   "expect": "A holiday open skate at the outdoor pavilion with festive party favors and a countdown to noon. The rec guide says regular admission applies but doesn’t print the price.",
+   "src": "https://longmontcolorado.gov/wp-content/uploads/2026/11/ws27-web-ada.pdf",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-nyd-zumba",
+   "name": "New Year’s Day Zumba Fitness Party",
+   "venue": "Longmont Recreation Center",
+   "town": "Longmont",
+   "lat": 40.1527,
+   "lng": -105.0865,
+   "cats": [
+    "active",
+    "holiday",
+    "community"
+   ],
+   "dates": [
+    "2027-01-01"
+   ],
+   "when": "day",
+   "hrs": "1 to 2:30 PM",
+   "pa": 10,
+   "energy": 3,
+   "deal": "$10; rec passes not valid",
+   "expect": "A 90-minute Zumba party to kick off the year at the rec center. The guide doesn’t list an age range.",
+   "src": "https://longmontcolorado.gov/wp-content/uploads/2026/11/ws27-web-ada.pdf",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-solstice-sound-bath",
+   "name": "Winter solstice sound bath",
+   "venue": "Lashley St Station",
+   "town": "Longmont",
+   "lat": 40.1695,
+   "lng": -105.1215,
+   "cats": [
+    "community",
+    "night"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "evening",
+   "hrs": "6:30 to 7:30 PM",
+   "pa": 25,
+   "kids": 0,
+   "minAge": 16,
+   "energy": 1,
+   "crowd": 1,
+   "deal": "$25 residents, $31.25 non-residents (course 113903)",
+   "expect": "A quiet hour-long sound bath for the solstice, ages 16 and up. Bring your own pillow; register through Longmont Recreation.",
+   "src": "https://longmontcolorado.gov/wp-content/uploads/2026/11/ws27-web-ada.pdf",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-winter-nature-fun",
+   "name": "Winter Nature Fun",
+   "venue": "Sandstone Ranch Visitors & Learning Center",
+   "town": "Longmont",
+   "lat": 40.156,
+   "lng": -105.042,
+   "cats": [
+    "family",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-23"
+   ],
+   "when": "day",
+   "hrs": "9 AM to noon",
+   "pa": 0,
+   "pk": 5,
+   "minAge": 3,
+   "indoor": 0,
+   "energy": 2,
+   "crowd": 1,
+   "deal": "$5 per child for residents, $6.25 non-residents; parents free",
+   "expect": "A drop-in winter-break morning for ages 3 and up with a craft, a nature walk and a storytime. Dress for the weather.",
+   "src": "https://longmontcolorado.gov/wp-content/uploads/2026/11/ws27-web-ada.pdf",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-break-sports-camps",
+   "name": "Winter break volleyball and basketball camps",
+   "venue": "Longmont Recreation Center",
+   "town": "Longmont",
+   "lat": 40.1527,
+   "lng": -105.0865,
+   "cats": [
+    "family",
+    "active"
+   ],
+   "dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "when": "day",
+   "hrs": "Volleyball grades 3 to 6, 9 to 11 AM; grades 7 to 8, 11 AM to 1 PM; basketball ages 8 to 12, 2 to 4 PM",
+   "pk": 100,
+   "minAge": 8,
+   "energy": 3,
+   "deal": "$100 residents, $125 non-residents for the two-day camp",
+   "expect": "Two-day winter break sports camps run by Longmont Recreation (volleyball course 112296, basketball 112291). Registration required.",
+   "src": "https://longmontcolorado.gov/wp-content/uploads/2026/11/ws27-web-ada.pdf",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-frida-stories-on-stage",
+   "name": "Stories on Stage: “Frida in Her Own Words”",
+   "venue": "Longmont Museum",
+   "town": "Longmont",
+   "lat": 40.152,
+   "lng": -105.085,
+   "cats": [
+    "arts",
+    "night"
+   ],
+   "dates": [
+    "2027-01-14"
+   ],
+   "when": "evening",
+   "hrs": "7 to 9 PM",
+   "pa": 18,
+   "energy": 1,
+   "deal": "$18 reserved seating, $15 museum members (plus online fees)",
+   "expect": "Actor Karen Slack performs Frida Kahlo’s journals and letters, tied to the museum’s Frida exhibit. Part of the adult Thursday Nights @ the Museum series.",
+   "src": "https://longmontcolorado.gov/event/stories-on-stage-frida-in-her-own-words/",
+   "img": "https://longmontcolorado.gov/wp-content/uploads/2026/11/Frida.jpg",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-art-sip-sardines",
+   "name": "Art & Sip: Sardine Painting on Wood",
+   "venue": "Longmont Museum",
+   "town": "Longmont",
+   "lat": 40.152,
+   "lng": -105.085,
+   "cats": [
+    "arts",
+    "night"
+   ],
+   "dates": [
+    "2027-01-14"
+   ],
+   "when": "evening",
+   "hrs": "4 to 8:30 PM",
+   "energy": 1,
+   "crowd": 1,
+   "deal": "Price not stated on the museum listing",
+   "expect": "A hands-on painting workshop in the museum’s Thursday Nights series. The listing gives the time window but not the price or format, so check before going.",
+   "src": "https://longmontcolorado.gov/museum/events-performances/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "longmont-csb-nutcracker",
+   "name": "Centennial State Ballet’s “The Nutcracker”",
+   "venue": "The Longmont Theatre Co., 513 Main St",
+   "town": "Longmont",
+   "lat": 40.168,
+   "lng": -105.1015,
+   "cats": [
+    "holiday",
+    "arts",
+    "family"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "when": "any",
+   "hrs": "6 PM Dec 18 to 20, plus 1 PM Dec 19 and 20",
+   "energy": 1,
+   "deal": "Prices listed online at centennialstateballet.ludus.com (not stated in the listing)",
+   "expect": "A hometown “Nutcracker” in a small downtown theater, with matinees on the weekend. Ticket prices weren’t in the listing.",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "lou-nyd-party",
+   "name": "New Year’s Day Sale and Party",
+   "venue": "Louisville Recreation & Senior Center",
+   "town": "Louisville",
+   "lat": 39.964,
+   "lng": -105.147,
+   "cats": [
+    "holiday",
+    "active",
+    "community",
+    "family"
+   ],
+   "dates": [
+    "2027-01-01"
+   ],
+   "when": "day",
+   "hrs": "7 AM to 7 PM; dance party 9 to 11 AM",
+   "energy": 3,
+   "deal": "Discounted admission and passes (in person only) and a “Pluck a Duck” prize game",
+   "expect": "The rec center opens on New Year’s Day with fitness classes all day, a morning dance party and child watch from 8:45 AM to 1:15 PM. Free InBody scans have only 15 sign-up slots.",
+   "src": "https://www.louisvilleco.gov/media/2bmnsz5b/col_winter2027-catalog-jan-april-web.pdf",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "erie-dndoggos",
+   "name": "DNDoggos: a TTRPG one-shot for grades 3 to 5",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.043,
+   "lng": -105.048,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "dates": [
+    "2026-12-22"
+   ],
+   "when": "day",
+   "hrs": "3 to 5 PM",
+   "energy": 2,
+   "crowd": 1,
+   "deal": "Library program; price not stated",
+   "expect": "A dog-themed tabletop role-playing adventure for kids in grades 3 to 5 during winter break. Seen on a calendar that mirrors the library’s listing, so check the LibCal page for registration.",
+   "src": "https://highplains.libcal.com/event/18010462",
+   "trust": "tip"
+  },
+  {
+   "id": "erie-kaiju-canvas",
+   "name": "Catch a Kaiju on Canvas",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.043,
+   "lng": -105.048,
+   "cats": [
+    "arts",
+    "family"
+   ],
+   "dates": [
+    "2026-12-23"
+   ],
+   "when": "evening",
+   "hrs": "4:30 to 6:30 PM",
+   "energy": 2,
+   "crowd": 1,
+   "deal": "Ticketed through the library’s LibCal; price and ages not stated",
+   "expect": "A painting session built around kaiju monsters in the library’s event space. Seen on a calendar that mirrors the library’s listing; tickets go through LibCal.",
+   "src": "https://highplains.libcal.com/event/17870838",
+   "trust": "tip"
+  },
+  {
+   "id": "erie-pokemon-hangout",
+   "name": "Pokémon Hang Out!",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.043,
+   "lng": -105.048,
+   "cats": [
+    "family",
+    "community"
+   ],
+   "dates": [
+    "2026-12-26"
+   ],
+   "when": "day",
+   "hrs": "2 to 2:45 PM",
+   "energy": 2,
+   "crowd": 1,
+   "deal": "Library program; price not stated",
+   "expect": "A short post-Christmas Pokémon meetup in the library’s Event Space West. Seen on a calendar that mirrors the library’s listing; ages not stated.",
+   "src": "https://events.yodel.today/longmontfrederickniwotlyons-co/event/High-Plains-Library-District---Erie-Community--Library/Pokemon-Hang-Out-/6ac92e33deac4eb356c9ec17",
+   "trust": "tip"
+  },
+  {
+   "id": "erie-teen-needle-felt",
+   "name": "Teens Needle Felting a Bird",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.043,
+   "lng": -105.048,
+   "cats": [
+    "arts"
+   ],
+   "dates": [
+    "2026-12-29"
+   ],
+   "when": "day",
+   "hrs": "2 to 4 PM",
+   "energy": 1,
+   "crowd": 1,
+   "deal": "Library program; price not stated",
+   "expect": "The teen version of the library’s needle-felted bird workshop, held during winter break. Seen on a calendar that mirrors the library’s listing; check LibCal for sign-up.",
+   "src": "https://events.yodel.today/longmontfrederickniwotlyons-co/event/High-Plains-Library-District---Erie-Community--Library/Teens-Needle-Felting-a-Bird/6ac92e368d9f94816d70f33e",
+   "trust": "tip"
+  },
+  {
+   "id": "erie-demo-dnd",
+   "name": "Demo Dungeons & Dragons: One Shots (ages 12 to 15)",
+   "venue": "Erie Community Library",
+   "town": "Erie",
+   "lat": 40.043,
+   "lng": -105.048,
+   "cats": [
+    "community"
+   ],
+   "dates": [
+    "2027-01-12"
+   ],
+   "when": "evening",
+   "hrs": "Starts 5:30 PM",
+   "minAge": 12,
+   "energy": 2,
+   "crowd": 1,
+   "deal": "Registration required; light snacks provided; price not stated",
+   "expect": "A beginner-friendly D&D series for ages 12 to 15; the January 12 session is for building characters. Seen on a calendar that mirrors the library’s listing.",
+   "src": "https://highplains.libcal.com/event/18060171",
+   "trust": "tip"
+  },
+  {
+   "id": "broomfield-inventhq-break",
+   "name": "inventHQ makerspace open hours (winter break)",
+   "venue": "inventHQ, Broomfield library",
+   "town": "Broomfield",
+   "lat": 39.923,
+   "lng": -105.066,
+   "cats": [
+    "family",
+    "arts"
+   ],
+   "dates": [
+    "2026-12-29",
+    "2026-12-31"
+   ],
+   "when": "day",
+   "hrs": "Tue Dec 29, 2 to 7 PM; Thu Dec 31, 2 to 5 PM",
+   "pa": 0,
+   "pk": 0,
+   "energy": 2,
+   "crowd": 1,
+   "deal": "Free, no registration; one-time waiver required",
+   "expect": "Drop-in makerspace time on the library’s second floor for all ages. Kids under 12 need an adult, and it closes at 5 PM on New Year’s Eve.",
+   "src": "https://compass.broomfield.org/events/week/2026/12/27",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "westminster-santa-sendoff",
+   "name": "Santa Send-Off Party",
+   "venue": "Little Monkey Bizness, Orchard Town Center",
+   "town": "Westminster",
+   "lat": 39.961,
+   "lng": -104.993,
+   "cats": [
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-23"
+   ],
+   "when": "evening",
+   "hrs": "4 to 6 PM",
+   "pk": 10,
+   "pa": 0,
+   "energy": 3,
+   "deal": "$10 per child; adults free (two adults per child)",
+   "expect": "A pre-Christmas party at a kids’ play space where Santa reads “’Twas the Night Before Christmas.”",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "westminster-paws-claus",
+   "name": "Paws & Claus",
+   "venue": "The Orchard Town Center",
+   "town": "Westminster",
+   "lat": 39.958,
+   "lng": -104.99,
+   "cats": [
+    "holiday",
+    "family",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "evening",
+   "hrs": "4 to 6 PM",
+   "indoor": 0,
+   "energy": 2,
+   "deal": "Price not stated",
+   "expect": "A Santa event for well-behaved dogs at the Orchard shopping center. The listing doesn’t give a price.",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "stjulien-gingerbread-tea",
+   "name": "Gingerbread Tea",
+   "venue": "St Julien Hotel & Spa",
+   "town": "Boulder",
+   "lat": 40.016,
+   "lng": -105.282,
+   "cats": [
+    "holiday",
+    "food",
+    "family"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "11 to 11:30 AM and 2 to 3 PM",
+   "pa": 59,
+   "pk": 39,
+   "energy": 1,
+   "deal": "$59 adults, $39 ages 12 and under",
+   "expect": "A holiday tea at Boulder’s downtown luxury hotel. Pricey, but a festive treat for families.",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fox-boombox-nye",
+   "name": "BoomBox with Future Joy: New Year’s Eve",
+   "venue": "Fox Theatre",
+   "town": "Boulder",
+   "lat": 40.008,
+   "lng": -105.276,
+   "cats": [
+    "music",
+    "night"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "evening",
+   "hrs": "9 PM",
+   "pa": 46.85,
+   "energy": 3,
+   "deal": "From $46.85",
+   "expect": "A New Year’s Eve dance show at the Fox on the Hill. Check the venue for age limits.",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "bpl-wonderful-life",
+   "name": "Saturday Classics: “It’s a Wonderful Life”",
+   "venue": "Boulder Public Library, Main Library (Canyon Theater)",
+   "town": "Boulder",
+   "lat": 40.013,
+   "lng": -105.281,
+   "cats": [
+    "holiday",
+    "arts"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "1 to 3:15 PM",
+   "pa": 0,
+   "energy": 1,
+   "deal": "Free library film screening",
+   "expect": "The 1946 holiday classic on the big screen in the library’s Canyon Theater, aimed at teens and adults. Found through Mile High on the Cheap’s library roundup.",
+   "src": "https://calendar.boulderlibrary.org/event/17461427",
+   "trust": "tip"
+  },
+  {
+   "id": "stanley-local-drive-market",
+   "name": "The Local Drive Holiday Market",
+   "venue": "The Local Drive Hangar, Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "holiday",
+    "community",
+    "night"
+   ],
+   "dates": [
+    "2026-12-18"
+   ],
+   "when": "evening",
+   "hrs": "5 to 9 PM",
+   "pa": 0,
+   "pk": 0,
+   "energy": 2,
+   "deal": "Free holiday market; RSVP enters you in a raffle",
+   "expect": "Thirteen local vendors sell handmade gifts, art, jewelry, sweets and golf apparel in The Local Drive’s hangar. Cocktails are for sale, so it leans grown-up, but entry is free.",
+   "src": "https://www.stanleymarketplace.com/all-events/the-local-drive-holiday-market"
+  },
+  {
+   "id": "stanley-jake-jubilee",
+   "name": "Live music: Jake & Jubilee",
+   "venue": "Stanley Marketplace (Common Area)",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "music",
+    "night"
+   ],
+   "dates": [
+    "2026-12-18"
+   ],
+   "when": "evening",
+   "hrs": "6 to 8 PM",
+   "energy": 2,
+   "deal": "Live music in the common area; price not stated",
+   "expect": "A Denver husband-and-wife duo mixing retro soul, R&B and indie pop plays the marketplace’s common area. Grab food or a drink from the vendors and listen while you wander.",
+   "src": "https://www.stanleymarketplace.com/all-events/live-music-jake-jubilee",
+   "img": "https://static1.squarespace.com/static/679006ca4ea95535ada3c0bb/67ad1726fe7e765f0601f7b4/6b00b0861f0d8768dd159c69/1795207632887/jakejubilee.jpeg?format=1500w"
+  },
+  {
+   "id": "stanley-line-dance",
+   "name": "Raw Groove: Grooveline Line Dance Lesson",
+   "venue": "Stanley Marketplace (Common Area)",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "music",
+    "active",
+    "night"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2027-01-15"
+   ],
+   "when": "evening",
+   "hrs": "7 to 9 PM",
+   "pa": 20,
+   "energy": 3,
+   "deal": "$20 two-hour all-levels line dance class",
+   "expect": "A two-hour line dance lesson set to country, R&B and soul, pitched at total beginners as well as people who know a few steps. Come solo or with friends; sign-up is through OvationTix.",
+   "src": "https://www.stanleymarketplace.com/all-events/raw-groove-grooveline-line-dance-lesson-9bhkr-pr6wf-rt6ge"
+  },
+  {
+   "id": "stanley-cooking-kid-cookies",
+   "name": "Cooking With Your Kid: Christmas Cookies",
+   "venue": "Create Kitchen & Bar, Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "holiday",
+    "family",
+    "food"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM",
+   "minAge": 6,
+   "energy": 2,
+   "deal": "Parent and kid cookie baking class (ages 6 to 9); price not stated",
+   "expect": "A hands-on class where a parent and a 6 to 9 year old bake and decorate Christmas cookies with colorful frostings. Price isn’t listed on the page, so check when you sign up.",
+   "src": "https://www.stanleymarketplace.com/all-events/cooking-with-your-kid-christmas-cookies",
+   "img": "https://static1.squarespace.com/static/679006ca4ea95535ada3c0bb/67ad1726fe7e765f0601f7b4/6b0744a04526292f758c8f49/1795638676929/cwyk+create.webp?format=1500w"
+  },
+  {
+   "id": "stanley-ye-wanton",
+   "name": "Ye Wanton Singers holiday carolers",
+   "venue": "Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "holiday",
+    "music",
+    "family"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM",
+   "energy": 2,
+   "deal": "A cappella carols during Santa photos; price not stated",
+   "expect": "Denver’s Ye Wanton Singers stroll with traditional Christmas carols in a cappella harmony while Santa photos are going on. Easy to pair with the other Saturday events at Stanley.",
+   "src": "https://www.stanleymarketplace.com/all-events/ye-wanton-singers"
+  },
+  {
+   "id": "stanley-old-saint-nick",
+   "name": "Old Saint Nick free Santa photos",
+   "venue": "Stanley Marketplace (Common Area)",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM (page also says 2 PM)",
+   "pa": 0,
+   "pk": 0,
+   "energy": 2,
+   "deal": "Free Santa visits and free holiday photos, no appointment",
+   "expect": "Santa sits in the common area for walk-up visits and free photos with no booking. The page gives two end times, so arrive early.",
+   "src": "https://www.stanleymarketplace.com/all-events/old-saint-nick"
+  },
+  {
+   "id": "stanley-neighborhood-carolers",
+   "name": "Neighborhood Music Carolers",
+   "venue": "Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "holiday",
+    "music",
+    "family"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM",
+   "energy": 2,
+   "deal": "All-ages holiday singalong; price not stated",
+   "expect": "Neighborhood Music leads festive favorites and invites everyone to sing along. The page calls it suitable for all ages.",
+   "src": "https://www.stanleymarketplace.com/all-events/neighborhood-music-carolers"
+  },
+  {
+   "id": "stanley-holiday-spin",
+   "name": "Holiday Spin all-vinyl DJ set",
+   "venue": "Wax Trax, Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "music",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-22"
+   ],
+   "when": "any",
+   "hrs": "3 to 8 PM",
+   "energy": 2,
+   "deal": "Live all-vinyl DJ set while you dig for records; price not stated",
+   "expect": "Wax Trax spins an all-vinyl DJ set while shoppers browse records and do last-minute gift hunting. Works for serious collectors and casual browsers alike.",
+   "src": "https://www.stanleymarketplace.com/all-events/holiday-spin"
+  },
+  {
+   "id": "stanley-yule-log",
+   "name": "Yule Log Class",
+   "venue": "Create Kitchen & Bar, Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "holiday",
+    "family",
+    "food"
+   ],
+   "dates": [
+    "2026-12-23"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 2 PM",
+   "energy": 2,
+   "deal": "Hands-on Bûche de Noël baking class; price not stated",
+   "expect": "Bake, roll and decorate a traditional Bûche de Noël. The page calls it good for the whole family and the sign-up link mentions ages 6 to 9; price isn’t listed.",
+   "src": "https://www.stanleymarketplace.com/all-events/yule-log-class",
+   "img": "https://static1.squarespace.com/static/679006ca4ea95535ada3c0bb/67ad1726fe7e765f0601f7b4/6b07462764672f3170809a50/1795809068600/20181215_131937.webp?format=1500w"
+  },
+  {
+   "id": "stanley-xposition",
+   "name": "Live music: Xposition",
+   "venue": "Stanley Marketplace",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "music"
+   ],
+   "dates": [
+    "2026-12-23"
+   ],
+   "when": "day",
+   "hrs": "12 to 2 PM",
+   "energy": 2,
+   "deal": "Midday set by a young local band; price not stated",
+   "expect": "A Denver band that formed at Denver School of the Arts plays improvised progressive originals and reworked covers. The exact spot inside Stanley was still “TBD” on the page.",
+   "src": "https://www.stanleymarketplace.com/all-events/live-music-xposition",
+   "img": "https://static1.squarespace.com/static/679006ca4ea95535ada3c0bb/67ad1726fe7e765f0601f7b4/6b09de1c54bab20a5a0e686e/1795808956032/Xposition.png?format=1500w"
+  },
+  {
+   "id": "stanley-nye-darcy-nelson",
+   "name": "New Year’s Eve live music with Darcy Nelson",
+   "venue": "Stanley Marketplace (Common Area)",
+   "town": "Aurora",
+   "lat": 39.7447,
+   "lng": -104.8915,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "cats": [
+    "music",
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "day",
+   "hrs": "3 to 5 PM",
+   "pa": 0,
+   "pk": 0,
+   "energy": 2,
+   "deal": "Free family-friendly acoustic NYE set",
+   "expect": "An afternoon acoustic show of holiday classics and originals, billed as family-friendly. Good for an early celebration before evening plans; it follows Stanley’s Noon Year’s Eve the same day.",
+   "src": "https://www.stanleymarketplace.com/all-events/new-years-eve-live-music-with-darcy-nelson",
+   "img": "https://static1.squarespace.com/static/679006ca4ea95535ada3c0bb/67ad1726fe7e765f0601f7b4/6b1ca849cbe87d7a2eb02ea2/1797040600362/Darcy+Nelson+MWF+2025+credit+Julia+GeorgeIMG_9691.jpg?format=1500w"
+  },
+  {
+   "id": "lefthand-desert-furs",
+   "name": "Desert Furs XMAS Espectacular",
+   "venue": "Left Hand Brewing Tasting Room",
+   "town": "Longmont",
+   "lat": 40.1588,
+   "lng": -105.1155,
+   "cats": [
+    "music",
+    "holiday",
+    "night"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "evening",
+   "hrs": "5:30 to 8:30 PM",
+   "pa": 0,
+   "energy": 3,
+   "deal": "Free holiday funk show",
+   "expect": "Desert Furs play original Christmas songs built on 60s and 70s funk grooves in the tasting room. Free, and the brewery says to bring the whole crew.",
+   "src": "https://lefthandbrewing.com/event/desert-furs-xmas-espectacular-in-the-tasting-room",
+   "img": "https://9e1f107ab36932bd7899-c167113948c837617fb235faa4253299.ssl.cf2.rackcdn.com/uploads/images/full/a27d929cfbff21996c0d0df79d53fd7b.jpg",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "oskar-nye-crick-wooder",
+   "name": "Crick Wooder New Year’s Eve Party",
+   "venue": "Oskar Blues Tasty Weasel Taproom",
+   "town": "Longmont",
+   "lat": 40.1458,
+   "lng": -105.1294,
+   "cats": [
+    "music",
+    "holiday",
+    "night"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "evening",
+   "hrs": "6:30 to 10:30 PM",
+   "pa": 0,
+   "energy": 3,
+   "deal": "Free NYE Grateful Dead set; midnight toast on Eastern time",
+   "expect": "Crick Wooder plays a Grateful Dead set and the brewery counts down to New Year’s at midnight Eastern, which is 10 PM here. Free admission; no age rule is stated beyond the site’s 21+ gate.",
+   "src": "https://oskarblues.com/event/crick-wooder-new-years-eve-party-2026-12-31/",
+   "img": "https://cooler-images.arryved.com/oskar-blues-brewery/OBB_NYE_8.5x11_Longmont_2026_1080-x1080-1.jpg?width=2250&height=2250",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "rmt-harry-potter-trivia",
+   "name": "Harry Potter Trivia Night",
+   "venue": "Rocky Mountain Tap & Garden",
+   "town": "Louisville",
+   "lat": 39.968,
+   "lng": -105.131,
+   "cats": [
+    "night",
+    "community"
+   ],
+   "dates": [
+    "2026-12-29"
+   ],
+   "when": "evening",
+   "hrs": "6 to 8 PM",
+   "energy": 2,
+   "deal": "Themed trivia, teams up to 6; best-dressed team wins a gift card; price not stated",
+   "expect": "A Harry Potter themed trivia night sponsored by Ratio Beerworks, with teams of up to six and a prize for the best-dressed team. Replaces the usual Tuesday trivia slot that week.",
+   "src": "https://rockymountaintap.com/louisville-louisville-lafayette-and-boulder-county-rocky-mountain-tap-and-garden-events",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "oldmine-bluegrass-jam",
+   "name": "Bluegrass Jam",
+   "venue": "The Old Mine",
+   "town": "Erie",
+   "lat": 40.0497,
+   "lng": -105.0497,
+   "cats": [
+    "music",
+    "community"
+   ],
+   "dates": [
+    "2027-01-14"
+   ],
+   "when": "evening",
+   "hrs": "5 to 7 PM",
+   "energy": 2,
+   "deal": "Monthly bluegrass jam (2nd Thursday); price not stated",
+   "expect": "The cidery’s monthly bluegrass jam, held the second Thursday of each month. The events page lists the schedule only, so the date is worked out from that pattern.",
+   "src": "https://www.theoldmine.com/events",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "cpw-mueller-winter-hiking",
+   "name": "Intro to Winter Hiking",
+   "venue": "Mueller State Park Visitor Center",
+   "town": "Divide",
+   "lat": 38.8836,
+   "lng": -105.1626,
+   "cats": [
+    "outdoors",
+    "active",
+    "family"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "when": "day",
+   "hrs": "10 AM to 12 PM, drop in any time",
+   "pk": 0,
+   "energy": 1,
+   "deal": "Free with a park pass",
+   "expect": "A drop-in table display inside the visitor center where a Mueller hiking guide shows how to layer, pick winter gear and stay safe; you can try equipment at your own pace. Indoors, with accessible restrooms.",
+   "src": "https://cpw.state.co.us/event/2026/12/intro-winter-hiking",
+   "trust": "v",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "cso-too-hot-handel",
+   "name": "“Too Hot to Handel: A Gospel Messiah”",
+   "venue": "Boettcher Concert Hall",
+   "town": "Denver",
+   "lat": 39.7453,
+   "lng": -104.999,
+   "cats": [
+    "music",
+    "holiday",
+    "night"
+   ],
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "when": "any",
+   "hrs": "Sat 7:30 PM; Sun 2:30 PM",
+   "deal": "Tickets $25.60 to $158.72 (per Denver Gazette listing)",
+   "expect": "The Colorado Symphony and Chorus do Handel’s Messiah as jazz, gospel and R&B, with guest soloists. Billed as an out-of-your-seat show rather than a quiet concert.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://coloradosymphony.org/view-all-events/"
+  },
+  {
+   "id": "cso-muppet-christmas-carol",
+   "name": "“The Muppet Christmas Carol” in Concert",
+   "venue": "Boettcher Concert Hall",
+   "town": "Denver",
+   "lat": 39.7453,
+   "lng": -104.999,
+   "cats": [
+    "music",
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "when": "evening",
+   "hrs": "7 PM",
+   "deal": "Tickets $61.44 to $194.56 (per Denver Gazette listing)",
+   "expect": "The Colorado Symphony plays the score live while the Muppet movie runs on the big screen. A good pick for families during winter break.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://coloradosymphony.org/view-all-events/"
+  },
+  {
+   "id": "cso-harry-potter-phoenix",
+   "name": "“Harry Potter and the Order of the Phoenix” in Concert",
+   "venue": "Boettcher Concert Hall",
+   "town": "Denver",
+   "lat": 39.7453,
+   "lng": -104.999,
+   "cats": [
+    "music",
+    "family"
+   ],
+   "dates": [
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "when": "any",
+   "hrs": "Fri and Sat 7 PM; Sun 2:30 PM",
+   "deal": "Price not stated on the symphony’s calendar",
+   "expect": "The full film on screen with the Colorado Symphony playing the score live. These film concerts tend to draw lots of fans in costume.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://coloradosymphony.org/view-all-events/"
+  },
+  {
+   "id": "cso-mlk-tribute",
+   "name": "Dr. Martin Luther King, Jr. Tribute concert",
+   "venue": "Boettcher Concert Hall",
+   "town": "Denver",
+   "lat": 39.7453,
+   "lng": -104.999,
+   "cats": [
+    "music",
+    "community"
+   ],
+   "dates": [
+    "2027-01-12"
+   ],
+   "when": "evening",
+   "hrs": "7 PM",
+   "deal": "Price not stated on the symphony’s calendar",
+   "expect": "The Colorado Symphony’s yearly concert honoring Dr. King, ahead of the MLK holiday. Check the symphony’s page for the program and tickets.",
+   "crowd": 2,
+   "energy": 1,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://coloradosymphony.org/view-all-events/"
+  },
+  {
+   "id": "colorado-ballet-nutcracker",
+   "name": "Colorado Ballet’s “The Nutcracker”",
+   "venue": "Ellie Caulkins Opera House",
+   "town": "Denver",
+   "lat": 39.7447,
+   "lng": -104.9985,
+   "cats": [
+    "arts",
+    "holiday",
+    "family",
+    "music"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "when": "any",
+   "hrs": "Most days 1 and 6:30 PM; Fri Dec 18 7:30 PM only; Dec 24 and 27 1 PM only",
+   "deal": "Tickets from $40",
+   "expect": "Denver’s big classic Nutcracker with live orchestra, in its final stretch. The Dec 18 show doubles as a hygiene-products drive for The Gathering Place.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://coloradoballet.org/The-Nutcracker"
+  },
+  {
+   "id": "dcpa-christmas-carol",
+   "name": "“A Christmas Carol”",
+   "venue": "Wolf Theatre, Denver Center for the Performing Arts",
+   "town": "Denver",
+   "lat": 39.7449,
+   "lng": -104.9975,
+   "cats": [
+    "arts",
+    "holiday",
+    "family"
+   ],
+   "from": "2026-12-18",
+   "to": "2026-12-27",
+   "when": "any",
+   "hrs": "Through Dec 27; show times vary, check the schedule",
+   "deal": "$41 to $195 plus an 18% service fee",
+   "expect": "The Denver Center’s long-running holiday musical take on Dickens, about 2 hours with one intermission. Recommended for ages 6 and up; kids 4 and up are allowed with a ticket.",
+   "minAge": 4,
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://denvercenter.org/tickets-events/a-christmas-carol",
+   "img": "https://www.denvercenter.org/wp-content/uploads/2024/03/XMAS25_Show_Tiles_TITLES_1080-x-1080.jpg"
+  },
+  {
+   "id": "dcpa-elf",
+   "name": "“Elf: The Musical”",
+   "venue": "Buell Theatre, Denver Center for the Performing Arts",
+   "town": "Denver",
+   "lat": 39.7452,
+   "lng": -104.997,
+   "cats": [
+    "arts",
+    "holiday",
+    "family"
+   ],
+   "from": "2026-12-22",
+   "to": "2026-12-27",
+   "when": "any",
+   "hrs": "Dec 22 to 27; show times not listed, check the schedule",
+   "deal": "$53 to $165 plus an 18% service fee",
+   "expect": "The touring Broadway musical of the Will Ferrell movie, listed for all ages. A short six-day run over Christmas week.",
+   "crowd": 3,
+   "energy": 3,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.denvercenter.org/tickets-events/elf",
+   "img": "https://www.denvercenter.org/wp-content/uploads/2026/03/ELF_Show-Tile_1080-x-1080.jpg"
+  },
+  {
+   "id": "mannheim-steamroller",
+   "name": "Mannheim Steamroller Christmas",
+   "venue": "Buell Theatre",
+   "town": "Denver",
+   "lat": 39.7452,
+   "lng": -104.997,
+   "cats": [
+    "music",
+    "holiday"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "when": "any",
+   "hrs": "Fri 7 PM; Sat 1 and 6:30 PM",
+   "deal": "$53 to $118 (per Denver Gazette listing)",
+   "expect": "The touring holiday rock and orchestral show that many families treat as a yearly tradition. Saturday has a matinee.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/"
+  },
+  {
+   "id": "denver-tuba-christmas",
+   "name": "Denver TubaChristmas",
+   "venue": "Sculpture Park, Denver Performing Arts Complex",
+   "town": "Denver",
+   "lat": 39.7425,
+   "lng": -104.9985,
+   "cats": [
+    "music",
+    "holiday",
+    "family",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "11 AM to noon",
+   "pa": 0,
+   "pk": 0,
+   "deal": "Free",
+   "expect": "Hundreds of tubas and euphoniums play carols outdoors, and the crowd sings along. Past years suggested bringing a chair and dressing for the cold.",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 0,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.yahoo.com/lifestyle/food-drink/articles/9things-colorado-weekend-dec-18-175229157.html"
+  },
+  {
+   "id": "golden-jingle-avenue",
+   "name": "Jingle on the Avenue",
+   "venue": "Washington Avenue, downtown Golden",
+   "town": "Golden",
+   "lat": 39.7555,
+   "lng": -105.2211,
+   "cats": [
+    "holiday",
+    "family",
+    "community",
+    "outdoors"
+   ],
+   "dates": [
+    "2026-12-19"
+   ],
+   "when": "day",
+   "hrs": "11 AM to 1 PM",
+   "pa": 0,
+   "pk": 0,
+   "deal": "Free",
+   "expect": "Holiday characters mingle along Washington Avenue with music, crafts and dog cart rides for little kids. Santa and Mrs. Claus pose for photos.",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 0,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.visitgolden.com/event/jingle-on-the-avenue/13821",
+   "img": "https://www.visitgolden.com/wp-content/uploads/2026/03/IMG_6163_c4685307-f514-4f89-8f2d-e22578136d41-768x1024.jpg"
+  },
+  {
+   "id": "last-chance-gift-fest",
+   "name": "Last Chance Gift Fest",
+   "venue": "Exhibit Building, Boulder County Fairgrounds",
+   "town": "Longmont",
+   "lat": 40.174,
+   "lng": -105.146,
+   "cats": [
+    "holiday",
+    "community"
+   ],
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "Sat 10 AM to 6 PM; Sun 10 AM to 5 PM",
+   "pa": 0,
+   "pk": 0,
+   "deal": "Free admission and parking (per 9News)",
+   "expect": "A big indoor craft and gift fair for last-minute shopping, the weekend before Christmas. 9News says there is live music at noon.",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://bouldercounty.gov/event/last-chance-gift-fest-5/"
+  },
+  {
+   "id": "copper-grand-prix",
+   "name": "Toyota U.S. Grand Prix halfpipe finals",
+   "venue": "Superpipe, Center Village",
+   "town": "Copper Mountain",
+   "lat": 39.5017,
+   "lng": -106.1511,
+   "cats": [
+    "active",
+    "outdoors",
+    "family"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "Fri freeski qualifiers 8:25 AM to 3:20 PM; Sat snowboard finals and Sun freeski finals noon to 2 PM",
+   "pa": 0,
+   "pk": 0,
+   "deal": "Free to watch at the superpipe",
+   "expect": "World Cup halfpipe riders compete on Copper’s 22-foot superpipe, with a vendor village 9 AM to 4 PM on the weekend. The finals at noon are the ones to catch.",
+   "crowd": 2,
+   "energy": 3,
+   "indoor": 0,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.townoffrisco.com/event/copper-mountain-events/toyota-us-grand-prix/"
+  },
+  {
+   "id": "pretty-lights-nye",
+   "name": "Pretty Lights New Year’s run",
+   "venue": "Mission Ballroom",
+   "town": "Denver",
+   "lat": 39.7713,
+   "lng": -104.98,
+   "cats": [
+    "music",
+    "night"
+   ],
+   "dates": [
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "when": "evening",
+   "hrs": "Dec 31 at 8 PM (per Denver Gazette); other nights’ times not stated",
+   "deal": "NYE from $272 (per Denver Gazette); other nights’ prices not stated",
+   "expect": "The Colorado electronic act’s three-night homecoming run. Expect a big, loud dance crowd; check the venue for age limits.",
+   "crowd": 3,
+   "energy": 3,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.jambase.com/article/pretty-lights-new-years-eve-run-2026-2027"
+  },
+  {
+   "id": "history-co-south-park",
+   "name": "“South Park: Handmade in Colorado” exhibit",
+   "venue": "Colorado History Museum (History Colorado Center)",
+   "town": "Denver",
+   "lat": 39.7357,
+   "lng": -104.9873,
+   "cats": [
+    "arts",
+    "community"
+   ],
+   "from": "2026-12-18",
+   "to": "2027-01-15",
+   "closed": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "when": "day",
+   "hrs": "Daily 10 AM to 5 PM (3 PM close Dec 24 and 31); timed entry",
+   "pa": 15,
+   "pk": 0,
+   "deal": "Included with general admission; museum FAQ lists adults $15, 18 and under free",
+   "expect": "Original sketches, scripts, puppets, costumes and props from Trey Parker and Matt Stone’s work, including South Park, The Book of Mormon and the Casa Bonita restoration. The show is adult humor, so judge for younger kids.",
+   "crowd": 2,
+   "energy": 1,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://denverite.com/2026/12/01/colorado-history-museum-south-park-exhibit/"
+  },
+  {
+   "id": "crm-polar-express",
+   "name": "The Polar Express Train Ride",
+   "venue": "Colorado Railroad Museum",
+   "town": "Golden",
+   "lat": 39.7716,
+   "lng": -105.1919,
+   "cats": [
+    "holiday",
+    "family",
+    "night"
+   ],
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "when": "evening",
+   "hrs": "Shows at 5, 6:30 and 8 PM (arrive 30 minutes early)",
+   "pa": 100,
+   "pk": 80,
+   "deal": "$80 ages 2 to 15, $100 ages 16 and up; under 2 free on a lap",
+   "expect": "A pajama train ride with a pre-show and an optional Santa visit. It has sold out ahead every year since 2020, so check availability before promising the kids.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://coloradorailroadmuseum.org/Polar-Express/",
+   "img": "https://coloradorailroadmuseum.org/wp-content/uploads/2019/04/Polar491.jpg"
+  },
+  {
+   "id": "union-station-santa",
+   "name": "Santa at the Station",
+   "venue": "Great Hall, Denver Union Station",
+   "town": "Denver",
+   "lat": 39.753,
+   "lng": -105.0002,
+   "cats": [
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "Venue page lists 11 AM to 4 PM (dates on it are from last year)",
+   "pa": 0,
+   "pk": 0,
+   "deal": "Free visits, first come first served; a paid skip-the-line pass is available (price not stated)",
+   "expect": "Free indoor visits with Santa and Mrs. Claus, and helpers take photos on your own phone. The station warns lines can run up to about three hours.",
+   "crowd": 3,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "tip",
+   "checked": "2026-12-18",
+   "src": "https://www.denverunionstation.com/events/santa-at-the-station/"
+  },
+  {
+   "id": "rtd-nye-zero-fare",
+   "name": "RTD Zero Fare for New Year’s Eve",
+   "venue": "RTD buses and trains",
+   "town": "Denver metro",
+   "lat": 39.753,
+   "lng": -105.0002,
+   "cats": [
+    "night",
+    "community"
+   ],
+   "dates": [
+    "2026-12-31"
+   ],
+   "when": "evening",
+   "hrs": "7 PM Dec 31 to 7 AM Jan 1",
+   "pa": 0,
+   "pk": 0,
+   "deal": "Free rides on RTD buses and rail",
+   "expect": "Free transit all night so you can get to the downtown fireworks and home without driving. Check last departures for your route before you go.",
+   "crowd": 2,
+   "energy": 1,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/"
+  },
+  {
+   "id": "cos-carols-cocoa",
+   "name": "Carols, Cocoa and Cocktails",
+   "venue": "Golden Hour, The Mining Exchange Hotel",
+   "town": "Colorado Springs",
+   "lat": 38.8339,
+   "lng": -104.8249,
+   "cats": [
+    "music",
+    "holiday",
+    "food"
+   ],
+   "dates": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10"
+   ],
+   "when": "day",
+   "hrs": "Sundays 4 to 6 PM",
+   "deal": "Price not stated",
+   "expect": "A Sunday afternoon of carols with cocoa and cocktails in a downtown hotel lounge. Low key; call ahead for details.",
+   "crowd": 1,
+   "energy": 1,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.visitcos.com/events/holidays/christmas/"
+  },
+  {
+   "id": "cherokee-wholiday",
+   "name": "Wholiday Celebration with the Grinch and Cindy Lou Who",
+   "venue": "Cherokee Ranch & Castle",
+   "town": "Sedalia",
+   "lat": 39.4305,
+   "lng": -104.9533,
+   "cats": [
+    "holiday",
+    "family"
+   ],
+   "dates": [
+    "2026-12-20"
+   ],
+   "when": "day",
+   "hrs": "2 to 4 PM",
+   "pa": 58.95,
+   "deal": "$58.95 (per Denver Gazette listing)",
+   "expect": "A Grinch-themed holiday party at a historic castle south of Denver. Pricey per person, so check what is included before booking.",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.denvergazette.com/2026/12/15/denver-and-beyond-holiday-events/"
+  },
+  {
+   "id": "estes-first-peoples",
+   "name": "First Peoples Festival",
+   "venue": "Estes Park Events Complex",
+   "town": "Estes Park",
+   "lat": 40.3723,
+   "lng": -105.5317,
+   "cats": [
+    "arts",
+    "community",
+    "music"
+   ],
+   "dates": [
+    "2027-01-14",
+    "2027-01-15"
+   ],
+   "when": "day",
+   "hrs": "Powwow Jan 14 and 15; Indigenous Art Market 9 AM to 4 PM from Jan 15; fashion show Jan 15",
+   "deal": "Prices not stated; the Jan 14 dinner is ticketed",
+   "expect": "A celebration of Indigenous culture with a Friendship Powwow, an art market of tribal artists, and a fashion show. It continues Jan 16 and 17 with a film festival at the Historic Park Theatre.",
+   "crowd": 2,
+   "energy": 2,
+   "indoor": 1,
+   "trust": "v",
+   "checked": "2026-12-18",
+   "src": "https://www.visitestespark.com/events-calendar/winter-events/first-peoples-festival/"
   }
  ]
 }
